@@ -1,0 +1,47 @@
+{
+  "id": "제주시_현지살롱_33.5074_126.5453",
+  "name": "현지살롱",
+  "region": "제주시",
+  "type": "market",
+  "coordinates": [
+    33.5074,
+    126.5453
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "새벽운영",
+    "카페투어",
+    "야경좋은곳",
+    "노을명소"
+  ],
+  "trust_score": 0.93,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.78,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-05-17"
+  },
+  "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+  "verified": true,
+  "last_updated": "2024-05-17",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 210,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 212,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

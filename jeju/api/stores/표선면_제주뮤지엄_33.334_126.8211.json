@@ -1,0 +1,46 @@
+{
+  "id": "표선면_제주뮤지엄_33.334_126.8211",
+  "name": "제주뮤지엄",
+  "region": "표선면",
+  "type": "gallery",
+  "coordinates": [
+    33.334,
+    126.8211
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "가성비",
+    "혼자여행좋은곳",
+    "가족이랑가기좋은곳"
+  ],
+  "trust_score": 0.73,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.91,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-08-18"
+  },
+  "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+  "verified": false,
+  "last_updated": "2025-08-18",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 598,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 433,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

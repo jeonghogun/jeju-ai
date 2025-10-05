@@ -1,0 +1,38 @@
+{
+  "id": "조천읍_소길어촌체험_33.504_126.6311",
+  "name": "소길어촌체험",
+  "region": "조천읍",
+  "type": "experience",
+  "coordinates": [
+    33.504,
+    126.6311
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "노을명소",
+    "가족이랑가기좋은곳",
+    "액티비티",
+    "새벽운영"
+  ],
+  "trust_score": 0.71,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.85,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-29"
+  },
+  "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+  "verified": true,
+  "last_updated": "2024-04-29",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 750,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "애월읍_한림바자_33.4594_126.3036",
+  "name": "한림바자",
+  "region": "애월읍",
+  "type": "market",
+  "coordinates": [
+    33.4594,
+    126.3036
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "야경좋은곳",
+    "노을명소",
+    "액티비티",
+    "혼자여행좋은곳",
+    "카페투어"
+  ],
+  "trust_score": 0.84,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.84,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-06-02"
+  },
+  "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+  "verified": true,
+  "last_updated": "2024-06-02",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 402,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 482,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 174,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

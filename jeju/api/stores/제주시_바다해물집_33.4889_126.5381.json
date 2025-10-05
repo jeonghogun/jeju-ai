@@ -1,0 +1,38 @@
+{
+  "id": "제주시_바다해물집_33.4889_126.5381",
+  "name": "바다해물집",
+  "region": "제주시",
+  "type": "restaurant",
+  "coordinates": [
+    33.4889,
+    126.5381
+  ],
+  "price_range": "5000-10000",
+  "tags": [
+    "비올때좋은곳",
+    "혼자여행좋은곳",
+    "야경좋은곳",
+    "현지인맛집"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.93,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-04-22"
+  },
+  "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+  "verified": true,
+  "last_updated": "2025-04-22",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 544,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

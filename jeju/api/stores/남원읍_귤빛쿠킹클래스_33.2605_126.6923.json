@@ -1,0 +1,47 @@
+{
+  "id": "남원읍_귤빛쿠킹클래스_33.2605_126.6923",
+  "name": "귤빛쿠킹클래스",
+  "region": "남원읍",
+  "type": "experience",
+  "coordinates": [
+    33.2605,
+    126.6923
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "새벽운영",
+    "문화체험",
+    "친구랑놀기좋은곳",
+    "노을명소"
+  ],
+  "trust_score": 0.76,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.72,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-08-20"
+  },
+  "description": "소규모 예약제로 운영되어 프라이빗한 시간을 보낼 수 있습니다.",
+  "verified": true,
+  "last_updated": "2025-08-20",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 280,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 644,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

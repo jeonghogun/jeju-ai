@@ -1,0 +1,55 @@
+{
+  "id": "한림읍_카멜리아바게트_33.4074_126.2714",
+  "name": "카멜리아바게트",
+  "region": "한림읍",
+  "type": "bakery",
+  "coordinates": [
+    33.4074,
+    126.2714
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "가성비",
+    "힐링스팟",
+    "아이동반가능"
+  ],
+  "trust_score": 0.86,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.77,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-04-18"
+  },
+  "description": "제철 과일을 활용한 디저트로 유명합니다.",
+  "verified": true,
+  "last_updated": "2025-04-18",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 274,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 595,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 679,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

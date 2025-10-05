@@ -1,0 +1,39 @@
+{
+  "id": "조천읍_새벽커피_33.5199_126.639",
+  "name": "새벽커피",
+  "region": "조천읍",
+  "type": "cafe",
+  "coordinates": [
+    33.5199,
+    126.639
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "자연경관",
+    "현지인맛집",
+    "아이동반가능",
+    "친구랑놀기좋은곳",
+    "힐링스팟"
+  ],
+  "trust_score": 0.95,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.72,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-12-07"
+  },
+  "description": "감귤 농장의 원두를 사용한 커피와 디저트가 인기입니다.",
+  "verified": true,
+  "last_updated": "2024-12-07",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 383,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

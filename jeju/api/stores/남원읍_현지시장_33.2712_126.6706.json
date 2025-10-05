@@ -1,0 +1,55 @@
+{
+  "id": "남원읍_현지시장_33.2712_126.6706",
+  "name": "현지시장",
+  "region": "남원읍",
+  "type": "market",
+  "coordinates": [
+    33.2712,
+    126.6706
+  ],
+  "price_range": "10000-18000",
+  "tags": [
+    "야경좋은곳",
+    "가족이랑가기좋은곳",
+    "실내데이트"
+  ],
+  "trust_score": 0.91,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.83,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-10-06"
+  },
+  "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+  "verified": true,
+  "last_updated": "2024-10-06",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 772,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 445,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 354,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

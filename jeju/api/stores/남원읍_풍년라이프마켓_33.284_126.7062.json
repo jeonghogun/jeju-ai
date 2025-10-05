@@ -1,0 +1,38 @@
+{
+  "id": "남원읍_풍년라이프마켓_33.284_126.7062",
+  "name": "풍년라이프마켓",
+  "region": "남원읍",
+  "type": "market",
+  "coordinates": [
+    33.284,
+    126.7062
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "문화체험",
+    "럭셔리",
+    "아이동반가능",
+    "노을명소"
+  ],
+  "trust_score": 0.83,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.93,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-11-21"
+  },
+  "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+  "verified": true,
+  "last_updated": "2024-11-21",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 662,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

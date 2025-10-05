@@ -1,0 +1,48 @@
+{
+  "id": "표선면_푸른식당_33.322_126.8367",
+  "name": "푸른식당",
+  "region": "표선면",
+  "type": "restaurant",
+  "coordinates": [
+    33.322,
+    126.8367
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "아이동반가능",
+    "비올때좋은곳",
+    "야경좋은곳",
+    "친구랑놀기좋은곳",
+    "카페투어"
+  ],
+  "trust_score": 0.73,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.73,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-08"
+  },
+  "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+  "verified": true,
+  "last_updated": "2025-01-08",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 364,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 462,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

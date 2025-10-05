@@ -1,0 +1,55 @@
+{
+  "id": "조천읍_귤빛승마_33.5469_126.6303",
+  "name": "귤빛승마",
+  "region": "조천읍",
+  "type": "experience",
+  "coordinates": [
+    33.5469,
+    126.6303
+  ],
+  "price_range": "20000-30000",
+  "tags": [
+    "우울할때좋은곳",
+    "새벽운영",
+    "아이동반가능"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.72,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-03-22"
+  },
+  "description": "소규모 예약제로 운영되어 프라이빗한 시간을 보낼 수 있습니다.",
+  "verified": false,
+  "last_updated": "2024-03-22",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 398,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 326,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 662,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

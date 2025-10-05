@@ -1,0 +1,47 @@
+{
+  "id": "서귀포시_하귤펜션_33.243_126.5775",
+  "name": "하귤펜션",
+  "region": "서귀포시",
+  "type": "accommodation",
+  "coordinates": [
+    33.243,
+    126.5775
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "실내데이트",
+    "아이동반가능",
+    "사진찍기좋은곳",
+    "럭셔리"
+  ],
+  "trust_score": 0.91,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.9,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-07-02"
+  },
+  "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+  "verified": true,
+  "last_updated": "2024-07-02",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 373,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 548,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

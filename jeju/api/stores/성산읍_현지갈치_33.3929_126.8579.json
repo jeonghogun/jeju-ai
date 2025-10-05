@@ -1,0 +1,37 @@
+{
+  "id": "성산읍_현지갈치_33.3929_126.8579",
+  "name": "현지갈치",
+  "region": "성산읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.3929,
+    126.8579
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "문화체험",
+    "야경좋은곳",
+    "액티비티"
+  ],
+  "trust_score": 0.81,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.78,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-25"
+  },
+  "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+  "verified": true,
+  "last_updated": "2024-04-25",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 197,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

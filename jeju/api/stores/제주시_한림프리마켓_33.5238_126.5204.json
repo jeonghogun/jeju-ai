@@ -1,0 +1,46 @@
+{
+  "id": "제주시_한림프리마켓_33.5238_126.5204",
+  "name": "한림프리마켓",
+  "region": "제주시",
+  "type": "market",
+  "coordinates": [
+    33.5238,
+    126.5204
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "사진찍기좋은곳",
+    "가성비",
+    "현지인맛집"
+  ],
+  "trust_score": 0.94,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.76,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-05-03"
+  },
+  "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+  "verified": true,
+  "last_updated": "2024-05-03",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 233,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 607,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

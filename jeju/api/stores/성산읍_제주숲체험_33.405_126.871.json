@@ -1,0 +1,47 @@
+{
+  "id": "성산읍_제주숲체험_33.405_126.871",
+  "name": "제주숲체험",
+  "region": "성산읍",
+  "type": "activity",
+  "coordinates": [
+    33.405,
+    126.871
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "노을명소",
+    "액티비티",
+    "가족이랑가기좋은곳",
+    "비올때좋은곳"
+  ],
+  "trust_score": 0.9,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.73,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-10-23"
+  },
+  "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-10-23",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 701,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 640,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

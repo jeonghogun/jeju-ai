@@ -1,0 +1,48 @@
+{
+  "id": "제주시_섬맛밥상_33.5256_126.5403",
+  "name": "섬맛밥상",
+  "region": "제주시",
+  "type": "restaurant",
+  "coordinates": [
+    33.5256,
+    126.5403
+  ],
+  "price_range": "25000-40000",
+  "tags": [
+    "새벽운영",
+    "가족이랑가기좋은곳",
+    "문화체험",
+    "혼자여행좋은곳",
+    "힐링스팟"
+  ],
+  "trust_score": 0.84,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.73,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-03"
+  },
+  "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+  "verified": true,
+  "last_updated": "2024-04-03",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 772,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 522,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

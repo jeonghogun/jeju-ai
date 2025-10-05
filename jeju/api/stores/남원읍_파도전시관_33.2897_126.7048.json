@@ -1,0 +1,37 @@
+{
+  "id": "남원읍_파도전시관_33.2897_126.7048",
+  "name": "파도전시관",
+  "region": "남원읍",
+  "type": "gallery",
+  "coordinates": [
+    33.2897,
+    126.7048
+  ],
+  "price_range": "10000-18000",
+  "tags": [
+    "친구랑놀기좋은곳",
+    "새벽운영",
+    "자연경관"
+  ],
+  "trust_score": 0.92,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.88,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-03-18"
+  },
+  "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+  "verified": true,
+  "last_updated": "2025-03-18",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 393,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

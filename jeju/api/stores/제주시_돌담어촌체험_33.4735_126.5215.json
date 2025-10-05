@@ -1,0 +1,47 @@
+{
+  "id": "제주시_돌담어촌체험_33.4735_126.5215",
+  "name": "돌담어촌체험",
+  "region": "제주시",
+  "type": "experience",
+  "coordinates": [
+    33.4735,
+    126.5215
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "가족이랑가기좋은곳",
+    "현지인맛집",
+    "노을명소",
+    "문화체험"
+  ],
+  "trust_score": 0.8,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.88,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-28"
+  },
+  "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+  "verified": false,
+  "last_updated": "2025-01-28",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 380,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 785,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

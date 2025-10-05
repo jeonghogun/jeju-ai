@@ -1,0 +1,39 @@
+{
+  "id": "표선면_돌담베이커리_33.3183_126.8513",
+  "name": "돌담베이커리",
+  "region": "표선면",
+  "type": "bakery",
+  "coordinates": [
+    33.3183,
+    126.8513
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "우울할때좋은곳",
+    "실내데이트",
+    "비올때좋은곳",
+    "노을명소",
+    "럭셔리"
+  ],
+  "trust_score": 0.78,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.74,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-13"
+  },
+  "description": "감귤 버터 스콘과 시그니처 케이크가 인기입니다.",
+  "verified": true,
+  "last_updated": "2024-04-13",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 214,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

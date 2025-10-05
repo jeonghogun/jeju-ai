@@ -1,0 +1,55 @@
+{
+  "id": "남원읍_바람문화살롱_33.2935_126.6809",
+  "name": "바람문화살롱",
+  "region": "남원읍",
+  "type": "gallery",
+  "coordinates": [
+    33.2935,
+    126.6809
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "야경좋은곳",
+    "액티비티",
+    "자연경관"
+  ],
+  "trust_score": 0.88,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.94,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-05-01"
+  },
+  "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+  "verified": true,
+  "last_updated": "2025-05-01",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 666,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 504,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 728,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

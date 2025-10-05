@@ -1,0 +1,39 @@
+{
+  "id": "애월읍_새벽스테이_33.4429_126.3011",
+  "name": "새벽스테이",
+  "region": "애월읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.4429,
+    126.3011
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "가족이랑가기좋은곳",
+    "럭셔리",
+    "우울할때좋은곳",
+    "현지인맛집",
+    "노을명소"
+  ],
+  "trust_score": 0.79,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.7,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-09-30"
+  },
+  "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+  "verified": true,
+  "last_updated": "2024-09-30",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 354,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

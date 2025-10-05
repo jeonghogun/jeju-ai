@@ -1,0 +1,55 @@
+{
+  "id": "한림읍_서귀포마켓_33.4221_126.2511",
+  "name": "서귀포마켓",
+  "region": "한림읍",
+  "type": "market",
+  "coordinates": [
+    33.4221,
+    126.2511
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "야경좋은곳",
+    "친구랑놀기좋은곳",
+    "아이동반가능"
+  ],
+  "trust_score": 0.77,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.75,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-05-16"
+  },
+  "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+  "verified": true,
+  "last_updated": "2025-05-16",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 757,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 447,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 532,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "서귀포시_하늘요가_33.2535_126.589",
+  "name": "하늘요가",
+  "region": "서귀포시",
+  "type": "activity",
+  "coordinates": [
+    33.2535,
+    126.589
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "우울할때좋은곳",
+    "자연경관",
+    "가족이랑가기좋은곳"
+  ],
+  "trust_score": 0.81,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.92,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-01-25"
+  },
+  "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-01-25",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 748,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 463,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 763,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

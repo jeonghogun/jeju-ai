@@ -1,0 +1,38 @@
+{
+  "id": "표선면_에코트래킹_33.333_126.843",
+  "name": "에코트래킹",
+  "region": "표선면",
+  "type": "activity",
+  "coordinates": [
+    33.333,
+    126.843
+  ],
+  "price_range": "10000-18000",
+  "tags": [
+    "카페투어",
+    "감성숙소",
+    "가족이랑가기좋은곳",
+    "문화체험"
+  ],
+  "trust_score": 0.91,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.81,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-03-31"
+  },
+  "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-03-31",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 361,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

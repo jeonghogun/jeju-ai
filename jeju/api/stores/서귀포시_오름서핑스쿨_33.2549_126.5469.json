@@ -1,0 +1,37 @@
+{
+  "id": "서귀포시_오름서핑스쿨_33.2549_126.5469",
+  "name": "오름서핑스쿨",
+  "region": "서귀포시",
+  "type": "activity",
+  "coordinates": [
+    33.2549,
+    126.5469
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "친구랑놀기좋은곳",
+    "감성숙소",
+    "야경좋은곳"
+  ],
+  "trust_score": 0.81,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.85,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-01-22"
+  },
+  "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+  "verified": true,
+  "last_updated": "2024-01-22",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 351,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

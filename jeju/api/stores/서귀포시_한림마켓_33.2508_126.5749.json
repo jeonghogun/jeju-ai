@@ -1,0 +1,39 @@
+{
+  "id": "서귀포시_한림마켓_33.2508_126.5749",
+  "name": "한림마켓",
+  "region": "서귀포시",
+  "type": "market",
+  "coordinates": [
+    33.2508,
+    126.5749
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "문화체험",
+    "액티비티",
+    "럭셔리",
+    "친구랑놀기좋은곳",
+    "비올때좋은곳"
+  ],
+  "trust_score": 0.93,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.87,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-04-21"
+  },
+  "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+  "verified": true,
+  "last_updated": "2025-04-21",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 724,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

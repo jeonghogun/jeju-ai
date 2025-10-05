@@ -1,0 +1,48 @@
+{
+  "id": "표선면_귤빛농장투어_33.342_126.835",
+  "name": "귤빛농장투어",
+  "region": "표선면",
+  "type": "experience",
+  "coordinates": [
+    33.342,
+    126.835
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "아이동반가능",
+    "감성숙소",
+    "친구랑놀기좋은곳",
+    "자연경관",
+    "문화체험"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.92,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-07-12"
+  },
+  "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+  "verified": true,
+  "last_updated": "2025-07-12",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 769,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 662,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

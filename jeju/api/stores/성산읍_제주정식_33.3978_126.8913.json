@@ -1,0 +1,37 @@
+{
+  "id": "성산읍_제주정식_33.3978_126.8913",
+  "name": "제주정식",
+  "region": "성산읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.3978,
+    126.8913
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "우울할때좋은곳",
+    "현지인맛집",
+    "노을명소"
+  ],
+  "trust_score": 0.91,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.84,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-02-23"
+  },
+  "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+  "verified": true,
+  "last_updated": "2025-02-23",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 611,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

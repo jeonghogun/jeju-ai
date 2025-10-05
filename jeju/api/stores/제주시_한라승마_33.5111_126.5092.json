@@ -1,0 +1,39 @@
+{
+  "id": "제주시_한라승마_33.5111_126.5092",
+  "name": "한라승마",
+  "region": "제주시",
+  "type": "experience",
+  "coordinates": [
+    33.5111,
+    126.5092
+  ],
+  "price_range": "15000-25000",
+  "tags": [
+    "힐링스팟",
+    "친구랑놀기좋은곳",
+    "사진찍기좋은곳",
+    "문화체험",
+    "가족이랑가기좋은곳"
+  ],
+  "trust_score": 0.7,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.76,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-01"
+  },
+  "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+  "verified": true,
+  "last_updated": "2025-01-01",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 784,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

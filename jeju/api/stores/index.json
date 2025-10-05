@@ -1,0 +1,5674 @@
+{
+  "updated_at": "2025-10-05",
+  "count": 120,
+  "stores": [
+    {
+      "id": "구좌읍_노을베이커리_33.5379_126.8519",
+      "name": "노을베이커리",
+      "region": "구좌읍",
+      "type": "cafe",
+      "coordinates": [
+        33.5379,
+        126.8519
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "아이동반가능",
+        "야경좋은곳",
+        "가성비"
+      ],
+      "trust_score": 0.83,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-10-04"
+      },
+      "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+      "verified": true,
+      "last_updated": "2024-10-04",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 212,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 599,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 460,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_노을스테이_33.541_126.8688",
+      "name": "노을스테이",
+      "region": "구좌읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.541,
+        126.8688
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "감성숙소",
+        "새벽운영",
+        "우울할때좋은곳"
+      ],
+      "trust_score": 0.87,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.82,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-02-04"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": true,
+      "last_updated": "2024-02-04",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 727,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 485,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 580,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_달빛브레드_33.5436_126.8631",
+      "name": "달빛브레드",
+      "region": "구좌읍",
+      "type": "bakery",
+      "coordinates": [
+        33.5436,
+        126.8631
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "문화체험",
+        "비올때좋은곳",
+        "카페투어",
+        "가성비"
+      ],
+      "trust_score": 0.75,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.89,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-07-24"
+      },
+      "description": "제철 과일을 활용한 디저트로 유명합니다.",
+      "verified": true,
+      "last_updated": "2025-07-24",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 393,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 516,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 460,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_돌담빌라_33.5205_126.8677",
+      "name": "돌담빌라",
+      "region": "구좌읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.5205,
+        126.8677
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "혼자여행좋은곳",
+        "럭셔리",
+        "아이동반가능",
+        "가성비"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.93,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-05-04"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": false,
+      "last_updated": "2025-05-04",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 479,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 544,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_돌문화살롱_33.5105_126.8411",
+      "name": "돌문화살롱",
+      "region": "구좌읍",
+      "type": "gallery",
+      "coordinates": [
+        33.5105,
+        126.8411
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "힐링스팟",
+        "혼자여행좋은곳",
+        "가성비"
+      ],
+      "trust_score": 0.72,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.78,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-06-27"
+      },
+      "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+      "verified": true,
+      "last_updated": "2024-06-27",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 183,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 198,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_바람버터_33.508_126.8668",
+      "name": "바람버터",
+      "region": "구좌읍",
+      "type": "cafe",
+      "coordinates": [
+        33.508,
+        126.8668
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "액티비티",
+        "아이동반가능",
+        "럭셔리",
+        "새벽운영"
+      ],
+      "trust_score": 0.73,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.83,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-15"
+      },
+      "description": "감귤 농장의 원두를 사용한 커피와 디저트가 인기입니다.",
+      "verified": true,
+      "last_updated": "2024-04-15",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 522,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 505,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 723,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_섬스튜디오_33.5182_126.8703",
+      "name": "섬스튜디오",
+      "region": "구좌읍",
+      "type": "gallery",
+      "coordinates": [
+        33.5182,
+        126.8703
+      ],
+      "price_range": "20000-30000",
+      "tags": [
+        "비올때좋은곳",
+        "새벽운영",
+        "문화체험",
+        "우울할때좋은곳",
+        "가족이랑가기좋은곳"
+      ],
+      "trust_score": 0.85,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.78,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-11-05"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": true,
+      "last_updated": "2024-11-05",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 508,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 432,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 289,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_자연공예체험_33.5251_126.8514",
+      "name": "자연공예체험",
+      "region": "구좌읍",
+      "type": "experience",
+      "coordinates": [
+        33.5251,
+        126.8514
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "카페투어",
+        "액티비티",
+        "야경좋은곳"
+      ],
+      "trust_score": 0.86,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-02-15"
+      },
+      "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+      "verified": true,
+      "last_updated": "2024-02-15",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 544,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 276,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 682,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_제주전복촌_33.5282_126.8561",
+      "name": "제주전복촌",
+      "region": "구좌읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.5282,
+        126.8561
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "혼자여행좋은곳",
+        "문화체험",
+        "카페투어",
+        "친구랑놀기좋은곳",
+        "자연경관"
+      ],
+      "trust_score": 0.85,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.76,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-25"
+      },
+      "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+      "verified": true,
+      "last_updated": "2024-04-25",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 601,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 298,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 375,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_한라승마_33.532_126.8421",
+      "name": "한라승마",
+      "region": "구좌읍",
+      "type": "activity",
+      "coordinates": [
+        33.532,
+        126.8421
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "카페투어",
+        "노을명소",
+        "비올때좋은곳"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.76,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-04-08"
+      },
+      "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+      "verified": false,
+      "last_updated": "2025-04-08",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 435,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 444,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_해풍밀면_33.5075_126.8679",
+      "name": "해풍밀면",
+      "region": "구좌읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.5075,
+        126.8679
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "감성숙소",
+        "럭셔리",
+        "노을명소",
+        "새벽운영",
+        "우울할때좋은곳"
+      ],
+      "trust_score": 0.92,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.81,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-07-06"
+      },
+      "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+      "verified": true,
+      "last_updated": "2025-07-06",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 722,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 289,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "구좌읍_현지해물집_33.5168_126.8575",
+      "name": "현지해물집",
+      "region": "구좌읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.5168,
+        126.8575
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "자연경관",
+        "비올때좋은곳",
+        "야경좋은곳",
+        "감성숙소"
+      ],
+      "trust_score": 0.84,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.78,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-03-21"
+      },
+      "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+      "verified": true,
+      "last_updated": "2025-03-21",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 685,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 445,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_감귤갤러리_33.2755_126.6731",
+      "name": "감귤갤러리",
+      "region": "남원읍",
+      "type": "gallery",
+      "coordinates": [
+        33.2755,
+        126.6731
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "우울할때좋은곳",
+        "문화체험",
+        "카페투어"
+      ],
+      "trust_score": 0.84,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.72,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-10-16"
+      },
+      "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+      "verified": true,
+      "last_updated": "2024-10-16",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 181,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 568,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 591,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_귤빛농장투어_33.2973_126.6898",
+      "name": "귤빛농장투어",
+      "region": "남원읍",
+      "type": "experience",
+      "coordinates": [
+        33.2973,
+        126.6898
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "우울할때좋은곳",
+        "힐링스팟",
+        "사진찍기좋은곳"
+      ],
+      "trust_score": 0.8,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.71,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-11-05"
+      },
+      "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+      "verified": true,
+      "last_updated": "2024-11-05",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 652,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 493,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_귤빛쿠킹클래스_33.2605_126.6923",
+      "name": "귤빛쿠킹클래스",
+      "region": "남원읍",
+      "type": "experience",
+      "coordinates": [
+        33.2605,
+        126.6923
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "새벽운영",
+        "문화체험",
+        "친구랑놀기좋은곳",
+        "노을명소"
+      ],
+      "trust_score": 0.76,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.72,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-08-20"
+      },
+      "description": "소규모 예약제로 운영되어 프라이빗한 시간을 보낼 수 있습니다.",
+      "verified": true,
+      "last_updated": "2025-08-20",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 280,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 644,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_돌담풀빌라_33.2595_126.6946",
+      "name": "돌담풀빌라",
+      "region": "남원읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.2595,
+        126.6946
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "자연경관",
+        "비올때좋은곳",
+        "야경좋은곳"
+      ],
+      "trust_score": 0.8,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.84,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-11"
+      },
+      "description": "모든 객실에서 노을이 보이는 감성 숙소입니다.",
+      "verified": true,
+      "last_updated": "2024-03-11",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 525,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 282,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_바람갤러리_33.2597_126.6846",
+      "name": "바람갤러리",
+      "region": "남원읍",
+      "type": "gallery",
+      "coordinates": [
+        33.2597,
+        126.6846
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "문화체험",
+        "사진찍기좋은곳",
+        "혼자여행좋은곳",
+        "자연경관"
+      ],
+      "trust_score": 0.87,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.81,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-02"
+      },
+      "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+      "verified": true,
+      "last_updated": "2024-04-02",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 247,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 312,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_바람문화살롱_33.2935_126.6809",
+      "name": "바람문화살롱",
+      "region": "남원읍",
+      "type": "gallery",
+      "coordinates": [
+        33.2935,
+        126.6809
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "야경좋은곳",
+        "액티비티",
+        "자연경관"
+      ],
+      "trust_score": 0.88,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.94,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-05-01"
+      },
+      "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+      "verified": true,
+      "last_updated": "2025-05-01",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 666,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 504,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 728,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_새벽살롱_33.2882_126.6727",
+      "name": "새벽살롱",
+      "region": "남원읍",
+      "type": "cafe",
+      "coordinates": [
+        33.2882,
+        126.6727
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "아이동반가능",
+        "감성숙소",
+        "가족이랑가기좋은곳",
+        "럭셔리",
+        "실내데이트"
+      ],
+      "trust_score": 0.76,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.91,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-05-28"
+      },
+      "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+      "verified": true,
+      "last_updated": "2025-05-28",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 370,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_제주승마_33.2595_126.6714",
+      "name": "제주승마",
+      "region": "남원읍",
+      "type": "activity",
+      "coordinates": [
+        33.2595,
+        126.6714
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "비올때좋은곳",
+        "가성비",
+        "문화체험"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.78,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-02-20"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-02-20",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 323,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 154,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 272,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_카멜리아과자점_33.2766_126.68",
+      "name": "카멜리아과자점",
+      "region": "남원읍",
+      "type": "bakery",
+      "coordinates": [
+        33.2766,
+        126.68
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "카페투어",
+        "혼자여행좋은곳",
+        "문화체험",
+        "럭셔리",
+        "가성비"
+      ],
+      "trust_score": 0.88,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-20"
+      },
+      "description": "천연 발효종을 사용하는 건강한 빵집입니다.",
+      "verified": false,
+      "last_updated": "2024-03-20",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 443,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 643,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 281,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_파도전시관_33.2897_126.7048",
+      "name": "파도전시관",
+      "region": "남원읍",
+      "type": "gallery",
+      "coordinates": [
+        33.2897,
+        126.7048
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "새벽운영",
+        "자연경관"
+      ],
+      "trust_score": 0.92,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.88,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-03-18"
+      },
+      "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+      "verified": true,
+      "last_updated": "2025-03-18",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 393,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_풍년라이프마켓_33.284_126.7062",
+      "name": "풍년라이프마켓",
+      "region": "남원읍",
+      "type": "market",
+      "coordinates": [
+        33.284,
+        126.7062
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "문화체험",
+        "럭셔리",
+        "아이동반가능",
+        "노을명소"
+      ],
+      "trust_score": 0.83,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.93,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-11-21"
+      },
+      "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+      "verified": true,
+      "last_updated": "2024-11-21",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 662,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "남원읍_현지시장_33.2712_126.6706",
+      "name": "현지시장",
+      "region": "남원읍",
+      "type": "market",
+      "coordinates": [
+        33.2712,
+        126.6706
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "야경좋은곳",
+        "가족이랑가기좋은곳",
+        "실내데이트"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.83,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-10-06"
+      },
+      "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+      "verified": true,
+      "last_updated": "2024-10-06",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 772,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 445,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 354,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_동문스퀘어_33.2673_126.5584",
+      "name": "동문스퀘어",
+      "region": "서귀포시",
+      "type": "market",
+      "coordinates": [
+        33.2673,
+        126.5584
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "감성숙소",
+        "현지인맛집",
+        "힐링스팟"
+      ],
+      "trust_score": 0.7,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-09-24"
+      },
+      "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+      "verified": true,
+      "last_updated": "2024-09-24",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 362,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_따뜻한스페이스_33.2598_126.5861",
+      "name": "따뜻한스페이스",
+      "region": "서귀포시",
+      "type": "cafe",
+      "coordinates": [
+        33.2598,
+        126.5861
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "아이동반가능",
+        "비올때좋은곳",
+        "카페투어",
+        "자연경관",
+        "실내데이트"
+      ],
+      "trust_score": 0.73,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.91,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-12"
+      },
+      "description": "주문 즉시 구워내는 빵과 함께 여유로운 브런치를 즐길 수 있습니다.",
+      "verified": true,
+      "last_updated": "2024-04-12",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 560,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 774,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 327,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_소금브레드_33.2534_126.5608",
+      "name": "소금브레드",
+      "region": "서귀포시",
+      "type": "bakery",
+      "coordinates": [
+        33.2534,
+        126.5608
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "새벽운영",
+        "액티비티",
+        "사진찍기좋은곳",
+        "친구랑놀기좋은곳"
+      ],
+      "trust_score": 0.83,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.93,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-02-11"
+      },
+      "description": "제철 과일을 활용한 디저트로 유명합니다.",
+      "verified": true,
+      "last_updated": "2025-02-11",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 167,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 285,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 385,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_에코요가_33.26_126.5581",
+      "name": "에코요가",
+      "region": "서귀포시",
+      "type": "activity",
+      "coordinates": [
+        33.26,
+        126.5581
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "문화체험",
+        "혼자여행좋은곳",
+        "새벽운영",
+        "감성숙소"
+      ],
+      "trust_score": 0.93,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.85,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-06-08"
+      },
+      "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+      "verified": false,
+      "last_updated": "2024-06-08",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 525,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 154,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 338,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_오름서핑스쿨_33.2549_126.5469",
+      "name": "오름서핑스쿨",
+      "region": "서귀포시",
+      "type": "activity",
+      "coordinates": [
+        33.2549,
+        126.5469
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "감성숙소",
+        "야경좋은곳"
+      ],
+      "trust_score": 0.81,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.85,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-01-22"
+      },
+      "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+      "verified": true,
+      "last_updated": "2024-01-22",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 351,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_오름트래킹_33.2532_126.5744",
+      "name": "오름트래킹",
+      "region": "서귀포시",
+      "type": "activity",
+      "coordinates": [
+        33.2532,
+        126.5744
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "카페투어",
+        "문화체험",
+        "혼자여행좋은곳",
+        "친구랑놀기좋은곳",
+        "현지인맛집"
+      ],
+      "trust_score": 0.9,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-04-13"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2025-04-13",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 703,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_제주스튜디오_33.2379_126.5451",
+      "name": "제주스튜디오",
+      "region": "서귀포시",
+      "type": "gallery",
+      "coordinates": [
+        33.2379,
+        126.5451
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "우울할때좋은곳",
+        "혼자여행좋은곳",
+        "가족이랑가기좋은곳"
+      ],
+      "trust_score": 0.88,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.82,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-01-13"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": false,
+      "last_updated": "2024-01-13",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 710,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 669,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 693,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_푸른갈치_33.2365_126.5649",
+      "name": "푸른갈치",
+      "region": "서귀포시",
+      "type": "restaurant",
+      "coordinates": [
+        33.2365,
+        126.5649
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "혼자여행좋은곳",
+        "럭셔리",
+        "감성숙소"
+      ],
+      "trust_score": 0.86,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.85,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-09-01"
+      },
+      "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+      "verified": true,
+      "last_updated": "2024-09-01",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 404,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 524,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_하귤펜션_33.243_126.5775",
+      "name": "하귤펜션",
+      "region": "서귀포시",
+      "type": "accommodation",
+      "coordinates": [
+        33.243,
+        126.5775
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "실내데이트",
+        "아이동반가능",
+        "사진찍기좋은곳",
+        "럭셔리"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.9,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-07-02"
+      },
+      "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+      "verified": true,
+      "last_updated": "2024-07-02",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 373,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 548,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_하늘요가_33.2535_126.589",
+      "name": "하늘요가",
+      "region": "서귀포시",
+      "type": "activity",
+      "coordinates": [
+        33.2535,
+        126.589
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "우울할때좋은곳",
+        "자연경관",
+        "가족이랑가기좋은곳"
+      ],
+      "trust_score": 0.81,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.92,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-01-25"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-01-25",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 748,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 463,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 763,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_한라서핑스쿨_33.2386_126.5818",
+      "name": "한라서핑스쿨",
+      "region": "서귀포시",
+      "type": "activity",
+      "coordinates": [
+        33.2386,
+        126.5818
+      ],
+      "price_range": "20000-30000",
+      "tags": [
+        "우울할때좋은곳",
+        "가족이랑가기좋은곳",
+        "액티비티",
+        "카페투어"
+      ],
+      "trust_score": 0.71,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.74,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-03-18"
+      },
+      "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+      "verified": false,
+      "last_updated": "2025-03-18",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 535,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 336,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 327,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "서귀포시_한림마켓_33.2508_126.5749",
+      "name": "한림마켓",
+      "region": "서귀포시",
+      "type": "market",
+      "coordinates": [
+        33.2508,
+        126.5749
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "문화체험",
+        "액티비티",
+        "럭셔리",
+        "친구랑놀기좋은곳",
+        "비올때좋은곳"
+      ],
+      "trust_score": 0.93,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.87,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-04-21"
+      },
+      "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+      "verified": true,
+      "last_updated": "2025-04-21",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 724,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_감귤갤러리_33.3716_126.8774",
+      "name": "감귤갤러리",
+      "region": "성산읍",
+      "type": "gallery",
+      "coordinates": [
+        33.3716,
+        126.8774
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "실내데이트",
+        "야경좋은곳",
+        "현지인맛집"
+      ],
+      "trust_score": 0.73,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.74,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-07"
+      },
+      "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+      "verified": true,
+      "last_updated": "2025-01-07",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 553,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 157,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_섬패러글라이딩_33.4028_126.8689",
+      "name": "섬패러글라이딩",
+      "region": "성산읍",
+      "type": "activity",
+      "coordinates": [
+        33.4028,
+        126.8689
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "우울할때좋은곳",
+        "실내데이트",
+        "힐링스팟",
+        "가족이랑가기좋은곳",
+        "아이동반가능"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.83,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-06-04"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2025-06-04",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 667,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 680,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_소길도예공방_33.3987_126.8993",
+      "name": "소길도예공방",
+      "region": "성산읍",
+      "type": "experience",
+      "coordinates": [
+        33.3987,
+        126.8993
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "새벽운영",
+        "자연경관",
+        "비올때좋은곳",
+        "가족이랑가기좋은곳",
+        "카페투어"
+      ],
+      "trust_score": 0.89,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.81,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-02-23"
+      },
+      "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+      "verified": false,
+      "last_updated": "2024-02-23",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 770,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 375,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_애월차문화_33.3715_126.8692",
+      "name": "애월차문화",
+      "region": "성산읍",
+      "type": "experience",
+      "coordinates": [
+        33.3715,
+        126.8692
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "감성숙소",
+        "가족이랑가기좋은곳",
+        "혼자여행좋은곳",
+        "액티비티",
+        "비올때좋은곳"
+      ],
+      "trust_score": 0.72,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.84,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-09-25"
+      },
+      "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+      "verified": false,
+      "last_updated": "2025-09-25",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 547,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 364,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_에코트래킹_33.3865_126.8856",
+      "name": "에코트래킹",
+      "region": "성산읍",
+      "type": "activity",
+      "coordinates": [
+        33.3865,
+        126.8856
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "가성비",
+        "현지인맛집",
+        "액티비티"
+      ],
+      "trust_score": 0.89,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-03"
+      },
+      "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+      "verified": true,
+      "last_updated": "2024-04-03",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 435,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 202,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 746,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_제주라이프마켓_33.3714_126.8753",
+      "name": "제주라이프마켓",
+      "region": "성산읍",
+      "type": "market",
+      "coordinates": [
+        33.3714,
+        126.8753
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "가성비",
+        "문화체험",
+        "비올때좋은곳",
+        "야경좋은곳"
+      ],
+      "trust_score": 0.78,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.75,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-04-15"
+      },
+      "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+      "verified": true,
+      "last_updated": "2025-04-15",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 342,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_제주숲체험_33.405_126.871",
+      "name": "제주숲체험",
+      "region": "성산읍",
+      "type": "activity",
+      "coordinates": [
+        33.405,
+        126.871
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "노을명소",
+        "액티비티",
+        "가족이랑가기좋은곳",
+        "비올때좋은곳"
+      ],
+      "trust_score": 0.9,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-10-23"
+      },
+      "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-10-23",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 701,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 640,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_제주정식_33.3978_126.8913",
+      "name": "제주정식",
+      "region": "성산읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.3978,
+        126.8913
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "우울할때좋은곳",
+        "현지인맛집",
+        "노을명소"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.84,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-02-23"
+      },
+      "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+      "verified": true,
+      "last_updated": "2025-02-23",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 611,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_제주펜션_33.3799_126.8686",
+      "name": "제주펜션",
+      "region": "성산읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.3799,
+        126.8686
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "우울할때좋은곳",
+        "가족이랑가기좋은곳",
+        "문화체험"
+      ],
+      "trust_score": 0.78,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.91,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-28"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": true,
+      "last_updated": "2024-03-28",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 214,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_푸른정식_33.3776_126.8762",
+      "name": "푸른정식",
+      "region": "성산읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.3776,
+        126.8762
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "야경좋은곳",
+        "혼자여행좋은곳",
+        "감성숙소",
+        "아이동반가능",
+        "액티비티"
+      ],
+      "trust_score": 0.7,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.95,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-08-29"
+      },
+      "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-08-29",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 526,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_하늘스쿠버_33.3974_126.9042",
+      "name": "하늘스쿠버",
+      "region": "성산읍",
+      "type": "activity",
+      "coordinates": [
+        33.3974,
+        126.9042
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "카페투어",
+        "사진찍기좋은곳",
+        "야경좋은곳",
+        "액티비티",
+        "새벽운영"
+      ],
+      "trust_score": 0.78,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.9,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-11-15"
+      },
+      "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+      "verified": false,
+      "last_updated": "2024-11-15",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 659,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 735,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "성산읍_현지갈치_33.3929_126.8579",
+      "name": "현지갈치",
+      "region": "성산읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.3929,
+        126.8579
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "문화체험",
+        "야경좋은곳",
+        "액티비티"
+      ],
+      "trust_score": 0.81,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.78,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-25"
+      },
+      "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+      "verified": true,
+      "last_updated": "2024-04-25",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 197,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_감귤펜션_33.2999_126.3215",
+      "name": "감귤펜션",
+      "region": "안덕면",
+      "type": "accommodation",
+      "coordinates": [
+        33.2999,
+        126.3215
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "액티비티",
+        "실내데이트",
+        "혼자여행좋은곳"
+      ],
+      "trust_score": 0.86,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.79,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-01-23"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": true,
+      "last_updated": "2024-01-23",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 220,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 311,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 310,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_노을호텔_33.2941_126.3051",
+      "name": "노을호텔",
+      "region": "안덕면",
+      "type": "accommodation",
+      "coordinates": [
+        33.2941,
+        126.3051
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "실내데이트",
+        "자연경관",
+        "현지인맛집",
+        "가성비"
+      ],
+      "trust_score": 0.76,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.71,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-08-31"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": false,
+      "last_updated": "2025-08-31",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 446,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 247,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_돌담케이크_33.3069_126.3294",
+      "name": "돌담케이크",
+      "region": "안덕면",
+      "type": "bakery",
+      "coordinates": [
+        33.3069,
+        126.3294
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "가족이랑가기좋은곳",
+        "실내데이트",
+        "노을명소"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.74,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-09-07"
+      },
+      "description": "천연 발효종을 사용하는 건강한 빵집입니다.",
+      "verified": false,
+      "last_updated": "2024-09-07",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 734,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 310,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_새벽케이크_33.2777_126.3097",
+      "name": "새벽케이크",
+      "region": "안덕면",
+      "type": "bakery",
+      "coordinates": [
+        33.2777,
+        126.3097
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "아이동반가능",
+        "우울할때좋은곳",
+        "사진찍기좋은곳"
+      ],
+      "trust_score": 0.81,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.82,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-26"
+      },
+      "description": "제철 과일을 활용한 디저트로 유명합니다.",
+      "verified": true,
+      "last_updated": "2025-01-26",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 403,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 738,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 189,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_새벽호텔_33.2984_126.33",
+      "name": "새벽호텔",
+      "region": "안덕면",
+      "type": "accommodation",
+      "coordinates": [
+        33.2984,
+        126.33
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "액티비티",
+        "야경좋은곳",
+        "새벽운영",
+        "자연경관"
+      ],
+      "trust_score": 0.74,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.87,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-16"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": false,
+      "last_updated": "2024-03-16",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 718,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 491,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_섬카약_33.3068_126.3286",
+      "name": "섬카약",
+      "region": "안덕면",
+      "type": "activity",
+      "coordinates": [
+        33.3068,
+        126.3286
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "현지인맛집",
+        "액티비티",
+        "가족이랑가기좋은곳",
+        "럭셔리"
+      ],
+      "trust_score": 0.7,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.94,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-04-30"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": false,
+      "last_updated": "2025-04-30",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 206,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 373,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 530,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_오일프리마켓_33.2771_126.3161",
+      "name": "오일프리마켓",
+      "region": "안덕면",
+      "type": "market",
+      "coordinates": [
+        33.2771,
+        126.3161
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "노을명소",
+        "실내데이트",
+        "자연경관",
+        "야경좋은곳"
+      ],
+      "trust_score": 0.84,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.79,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-02"
+      },
+      "description": "핸드메이드 작가들과 플리마켓이 정기적으로 열립니다.",
+      "verified": false,
+      "last_updated": "2025-01-02",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 695,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 533,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_우도갤러리_33.2711_126.3387",
+      "name": "우도갤러리",
+      "region": "안덕면",
+      "type": "gallery",
+      "coordinates": [
+        33.2711,
+        126.3387
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "혼자여행좋은곳",
+        "실내데이트",
+        "힐링스팟",
+        "노을명소",
+        "우울할때좋은곳"
+      ],
+      "trust_score": 0.93,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.9,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-10"
+      },
+      "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+      "verified": true,
+      "last_updated": "2024-03-10",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 440,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 629,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 669,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_제주카약_33.2725_126.3237",
+      "name": "제주카약",
+      "region": "안덕면",
+      "type": "activity",
+      "coordinates": [
+        33.2725,
+        126.3237
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "노을명소",
+        "가족이랑가기좋은곳",
+        "야경좋은곳",
+        "가성비",
+        "현지인맛집"
+      ],
+      "trust_score": 0.76,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.81,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-07-29"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": false,
+      "last_updated": "2024-07-29",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 668,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_제주향수공방_33.294_126.304",
+      "name": "제주향수공방",
+      "region": "안덕면",
+      "type": "experience",
+      "coordinates": [
+        33.294,
+        126.304
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "자연경관",
+        "비올때좋은곳",
+        "노을명소",
+        "야경좋은곳"
+      ],
+      "trust_score": 0.89,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-03-30"
+      },
+      "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+      "verified": true,
+      "last_updated": "2025-03-30",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 545,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_카페살롱_33.2719_126.3422",
+      "name": "카페살롱",
+      "region": "안덕면",
+      "type": "cafe",
+      "coordinates": [
+        33.2719,
+        126.3422
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "럭셔리",
+        "실내데이트",
+        "가성비",
+        "문화체험",
+        "야경좋은곳"
+      ],
+      "trust_score": 0.94,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-12-22"
+      },
+      "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+      "verified": true,
+      "last_updated": "2024-12-22",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 533,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 193,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "안덕면_하늘스쿠버_33.2882_126.333",
+      "name": "하늘스쿠버",
+      "region": "안덕면",
+      "type": "activity",
+      "coordinates": [
+        33.2882,
+        126.333
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "아이동반가능",
+        "비올때좋은곳",
+        "노을명소",
+        "문화체험",
+        "힐링스팟"
+      ],
+      "trust_score": 0.85,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.76,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-05-08"
+      },
+      "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-05-08",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 703,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 188,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 605,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_돌아트랩_33.4573_126.3242",
+      "name": "돌아트랩",
+      "region": "애월읍",
+      "type": "gallery",
+      "coordinates": [
+        33.4573,
+        126.3242
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "힐링스팟",
+        "가족이랑가기좋은곳",
+        "우울할때좋은곳"
+      ],
+      "trust_score": 0.79,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.9,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-10-06"
+      },
+      "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+      "verified": true,
+      "last_updated": "2024-10-06",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 284,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 685,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_바다바게트_33.4843_126.3035",
+      "name": "바다바게트",
+      "region": "애월읍",
+      "type": "bakery",
+      "coordinates": [
+        33.4843,
+        126.3035
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "럭셔리",
+        "문화체험",
+        "아이동반가능"
+      ],
+      "trust_score": 0.72,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.92,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-13"
+      },
+      "description": "감귤 버터 스콘과 시그니처 케이크가 인기입니다.",
+      "verified": false,
+      "last_updated": "2025-01-13",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 501,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 224,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 497,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_바람아트랩_33.4441_126.316",
+      "name": "바람아트랩",
+      "region": "애월읍",
+      "type": "gallery",
+      "coordinates": [
+        33.4441,
+        126.316
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "야경좋은곳",
+        "혼자여행좋은곳",
+        "실내데이트",
+        "사진찍기좋은곳"
+      ],
+      "trust_score": 0.72,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.83,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-05-09"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": true,
+      "last_updated": "2025-05-09",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 591,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_빛아틀리에_33.4414_126.3109",
+      "name": "빛아틀리에",
+      "region": "애월읍",
+      "type": "gallery",
+      "coordinates": [
+        33.4414,
+        126.3109
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "혼자여행좋은곳",
+        "럭셔리"
+      ],
+      "trust_score": 0.95,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.94,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-16"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": true,
+      "last_updated": "2024-04-16",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 201,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_새벽라운지_33.476_126.305",
+      "name": "새벽라운지",
+      "region": "애월읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.476,
+        126.305
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "카페투어",
+        "럭셔리",
+        "현지인맛집"
+      ],
+      "trust_score": 0.79,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.88,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-09-08"
+      },
+      "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+      "verified": true,
+      "last_updated": "2024-09-08",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 638,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 526,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_새벽스테이_33.4429_126.3011",
+      "name": "새벽스테이",
+      "region": "애월읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.4429,
+        126.3011
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "가족이랑가기좋은곳",
+        "럭셔리",
+        "우울할때좋은곳",
+        "현지인맛집",
+        "노을명소"
+      ],
+      "trust_score": 0.79,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.7,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-09-30"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": true,
+      "last_updated": "2024-09-30",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 354,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_소금케이크_33.4662_126.3186",
+      "name": "소금케이크",
+      "region": "애월읍",
+      "type": "bakery",
+      "coordinates": [
+        33.4662,
+        126.3186
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "감성숙소",
+        "아이동반가능",
+        "카페투어",
+        "문화체험",
+        "자연경관"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.94,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-12-26"
+      },
+      "description": "제철 과일을 활용한 디저트로 유명합니다.",
+      "verified": true,
+      "last_updated": "2024-12-26",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 467,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 646,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 436,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_애월향수공방_33.4507_126.2881",
+      "name": "애월향수공방",
+      "region": "애월읍",
+      "type": "experience",
+      "coordinates": [
+        33.4507,
+        126.2881
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "사진찍기좋은곳",
+        "비올때좋은곳",
+        "럭셔리"
+      ],
+      "trust_score": 0.76,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.76,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-11-20"
+      },
+      "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+      "verified": true,
+      "last_updated": "2024-11-20",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 179,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 517,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 628,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_우도전시관_33.474_126.2935",
+      "name": "우도전시관",
+      "region": "애월읍",
+      "type": "gallery",
+      "coordinates": [
+        33.474,
+        126.2935
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "감성숙소",
+        "노을명소",
+        "아이동반가능"
+      ],
+      "trust_score": 0.94,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.81,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-02-27"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": false,
+      "last_updated": "2024-02-27",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 274,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_제주정식_33.4558_126.3321",
+      "name": "제주정식",
+      "region": "애월읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.4558,
+        126.3321
+      ],
+      "price_range": "20000-30000",
+      "tags": [
+        "사진찍기좋은곳",
+        "비올때좋은곳",
+        "실내데이트"
+      ],
+      "trust_score": 0.71,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.82,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-07-04"
+      },
+      "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+      "verified": true,
+      "last_updated": "2024-07-04",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 683,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 333,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 612,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_제주펜션_33.4539_126.2908",
+      "name": "제주펜션",
+      "region": "애월읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.4539,
+        126.2908
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "액티비티",
+        "아이동반가능",
+        "문화체험",
+        "친구랑놀기좋은곳"
+      ],
+      "trust_score": 0.83,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.88,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-06-03"
+      },
+      "description": "모든 객실에서 노을이 보이는 감성 숙소입니다.",
+      "verified": true,
+      "last_updated": "2025-06-03",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 341,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 543,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "애월읍_한림바자_33.4594_126.3036",
+      "name": "한림바자",
+      "region": "애월읍",
+      "type": "market",
+      "coordinates": [
+        33.4594,
+        126.3036
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "야경좋은곳",
+        "노을명소",
+        "액티비티",
+        "혼자여행좋은곳",
+        "카페투어"
+      ],
+      "trust_score": 0.84,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.84,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-06-02"
+      },
+      "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+      "verified": true,
+      "last_updated": "2024-06-02",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 402,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 482,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 174,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_돌담라운지_33.4763_126.5432",
+      "name": "돌담라운지",
+      "region": "제주시",
+      "type": "accommodation",
+      "coordinates": [
+        33.4763,
+        126.5432
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "현지인맛집",
+        "가족이랑가기좋은곳",
+        "사진찍기좋은곳"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.7,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-02-17"
+      },
+      "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+      "verified": true,
+      "last_updated": "2025-02-17",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 676,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 700,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_돌담어촌체험_33.4735_126.5215",
+      "name": "돌담어촌체험",
+      "region": "제주시",
+      "type": "experience",
+      "coordinates": [
+        33.4735,
+        126.5215
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "가족이랑가기좋은곳",
+        "현지인맛집",
+        "노을명소",
+        "문화체험"
+      ],
+      "trust_score": 0.8,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.88,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-28"
+      },
+      "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+      "verified": false,
+      "last_updated": "2025-01-28",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 380,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 785,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_돌하르방밥상_33.5042_126.5444",
+      "name": "돌하르방밥상",
+      "region": "제주시",
+      "type": "restaurant",
+      "coordinates": [
+        33.5042,
+        126.5444
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "액티비티",
+        "실내데이트",
+        "가족이랑가기좋은곳",
+        "가성비"
+      ],
+      "trust_score": 0.74,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.85,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-09"
+      },
+      "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+      "verified": true,
+      "last_updated": "2024-03-09",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 773,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 416,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_바다해물집_33.4889_126.5381",
+      "name": "바다해물집",
+      "region": "제주시",
+      "type": "restaurant",
+      "coordinates": [
+        33.4889,
+        126.5381
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "비올때좋은곳",
+        "혼자여행좋은곳",
+        "야경좋은곳",
+        "현지인맛집"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.93,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-04-22"
+      },
+      "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+      "verified": true,
+      "last_updated": "2025-04-22",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 544,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_섬맛밥상_33.5256_126.5403",
+      "name": "섬맛밥상",
+      "region": "제주시",
+      "type": "restaurant",
+      "coordinates": [
+        33.5256,
+        126.5403
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "새벽운영",
+        "가족이랑가기좋은곳",
+        "문화체험",
+        "혼자여행좋은곳",
+        "힐링스팟"
+      ],
+      "trust_score": 0.84,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-03"
+      },
+      "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+      "verified": true,
+      "last_updated": "2024-04-03",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 772,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 522,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_은하스테이_33.501_126.5238",
+      "name": "은하스테이",
+      "region": "제주시",
+      "type": "accommodation",
+      "coordinates": [
+        33.501,
+        126.5238
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "자연경관",
+        "카페투어",
+        "럭셔리",
+        "비올때좋은곳",
+        "아이동반가능"
+      ],
+      "trust_score": 0.7,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.85,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-09-18"
+      },
+      "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+      "verified": true,
+      "last_updated": "2025-09-18",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 711,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 752,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 673,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_제주카약_33.5018_126.5475",
+      "name": "제주카약",
+      "region": "제주시",
+      "type": "activity",
+      "coordinates": [
+        33.5018,
+        126.5475
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "액티비티",
+        "힐링스팟",
+        "친구랑놀기좋은곳",
+        "우울할때좋은곳",
+        "비올때좋은곳"
+      ],
+      "trust_score": 0.79,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.82,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-06-21"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2025-06-21",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 779,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 553,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 418,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_한라승마_33.5111_126.5092",
+      "name": "한라승마",
+      "region": "제주시",
+      "type": "experience",
+      "coordinates": [
+        33.5111,
+        126.5092
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "힐링스팟",
+        "친구랑놀기좋은곳",
+        "사진찍기좋은곳",
+        "문화체험",
+        "가족이랑가기좋은곳"
+      ],
+      "trust_score": 0.7,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.76,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-01"
+      },
+      "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+      "verified": true,
+      "last_updated": "2025-01-01",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 784,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_한림바자_33.5062_126.5232",
+      "name": "한림바자",
+      "region": "제주시",
+      "type": "market",
+      "coordinates": [
+        33.5062,
+        126.5232
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "액티비티",
+        "혼자여행좋은곳",
+        "현지인맛집",
+        "감성숙소",
+        "우울할때좋은곳"
+      ],
+      "trust_score": 0.8,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.76,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-05-03"
+      },
+      "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+      "verified": true,
+      "last_updated": "2024-05-03",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 627,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_한림스퀘어_33.518_126.5214",
+      "name": "한림스퀘어",
+      "region": "제주시",
+      "type": "market",
+      "coordinates": [
+        33.518,
+        126.5214
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "아이동반가능",
+        "노을명소",
+        "가족이랑가기좋은곳",
+        "액티비티"
+      ],
+      "trust_score": 0.93,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.91,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-26"
+      },
+      "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+      "verified": false,
+      "last_updated": "2025-01-26",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 348,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 725,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_한림프리마켓_33.5238_126.5204",
+      "name": "한림프리마켓",
+      "region": "제주시",
+      "type": "market",
+      "coordinates": [
+        33.5238,
+        126.5204
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "사진찍기좋은곳",
+        "가성비",
+        "현지인맛집"
+      ],
+      "trust_score": 0.94,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.76,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-05-03"
+      },
+      "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+      "verified": true,
+      "last_updated": "2024-05-03",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 233,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 607,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "제주시_현지살롱_33.5074_126.5453",
+      "name": "현지살롱",
+      "region": "제주시",
+      "type": "market",
+      "coordinates": [
+        33.5074,
+        126.5453
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "새벽운영",
+        "카페투어",
+        "야경좋은곳",
+        "노을명소"
+      ],
+      "trust_score": 0.93,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.78,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-05-17"
+      },
+      "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+      "verified": true,
+      "last_updated": "2024-05-17",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 210,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 212,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_감귤호텔_33.5144_126.6532",
+      "name": "감귤호텔",
+      "region": "조천읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.5144,
+        126.6532
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "카페투어",
+        "새벽운영"
+      ],
+      "trust_score": 0.72,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.89,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-09-16"
+      },
+      "description": "모든 객실에서 노을이 보이는 감성 숙소입니다.",
+      "verified": true,
+      "last_updated": "2024-09-16",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 239,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_귤빛승마_33.5469_126.6303",
+      "name": "귤빛승마",
+      "region": "조천읍",
+      "type": "experience",
+      "coordinates": [
+        33.5469,
+        126.6303
+      ],
+      "price_range": "20000-30000",
+      "tags": [
+        "우울할때좋은곳",
+        "새벽운영",
+        "아이동반가능"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.72,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-22"
+      },
+      "description": "소규모 예약제로 운영되어 프라이빗한 시간을 보낼 수 있습니다.",
+      "verified": false,
+      "last_updated": "2024-03-22",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 398,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 326,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 662,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_돌하르방전복촌_33.504_126.625",
+      "name": "돌하르방전복촌",
+      "region": "조천읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.504,
+        126.625
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "비올때좋은곳",
+        "현지인맛집",
+        "사진찍기좋은곳",
+        "노을명소",
+        "액티비티"
+      ],
+      "trust_score": 0.72,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.85,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-08-11"
+      },
+      "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+      "verified": true,
+      "last_updated": "2025-08-11",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 195,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 204,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_바다리조트_33.5526_126.6301",
+      "name": "바다리조트",
+      "region": "조천읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.5526,
+        126.6301
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "우울할때좋은곳",
+        "현지인맛집",
+        "문화체험",
+        "가성비",
+        "럭셔리"
+      ],
+      "trust_score": 0.74,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.93,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-10"
+      },
+      "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+      "verified": true,
+      "last_updated": "2024-04-10",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 580,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 179,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_새벽스페이스_33.5141_126.6322",
+      "name": "새벽스페이스",
+      "region": "조천읍",
+      "type": "cafe",
+      "coordinates": [
+        33.5141,
+        126.6322
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "아이동반가능",
+        "실내데이트",
+        "가성비",
+        "문화체험"
+      ],
+      "trust_score": 0.85,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-05-20"
+      },
+      "description": "감귤 농장의 원두를 사용한 커피와 디저트가 인기입니다.",
+      "verified": false,
+      "last_updated": "2024-05-20",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 194,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 162,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 741,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_새벽커피_33.5199_126.639",
+      "name": "새벽커피",
+      "region": "조천읍",
+      "type": "cafe",
+      "coordinates": [
+        33.5199,
+        126.639
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "자연경관",
+        "현지인맛집",
+        "아이동반가능",
+        "친구랑놀기좋은곳",
+        "힐링스팟"
+      ],
+      "trust_score": 0.95,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.72,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-12-07"
+      },
+      "description": "감귤 농장의 원두를 사용한 커피와 디저트가 인기입니다.",
+      "verified": true,
+      "last_updated": "2024-12-07",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 383,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_소길어촌체험_33.504_126.6311",
+      "name": "소길어촌체험",
+      "region": "조천읍",
+      "type": "experience",
+      "coordinates": [
+        33.504,
+        126.6311
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "노을명소",
+        "가족이랑가기좋은곳",
+        "액티비티",
+        "새벽운영"
+      ],
+      "trust_score": 0.71,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.85,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-29"
+      },
+      "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+      "verified": true,
+      "last_updated": "2024-04-29",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 750,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_애월농장투어_33.5475_126.6263",
+      "name": "애월농장투어",
+      "region": "조천읍",
+      "type": "experience",
+      "coordinates": [
+        33.5475,
+        126.6263
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "새벽운영",
+        "감성숙소",
+        "액티비티"
+      ],
+      "trust_score": 0.78,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.92,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-07-01"
+      },
+      "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+      "verified": true,
+      "last_updated": "2024-07-01",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 488,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 431,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 294,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_오름서핑스쿨_33.5283_126.6377",
+      "name": "오름서핑스쿨",
+      "region": "조천읍",
+      "type": "activity",
+      "coordinates": [
+        33.5283,
+        126.6377
+      ],
+      "price_range": "20000-30000",
+      "tags": [
+        "새벽운영",
+        "감성숙소",
+        "친구랑놀기좋은곳",
+        "사진찍기좋은곳",
+        "현지인맛집"
+      ],
+      "trust_score": 0.88,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.91,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-08-13"
+      },
+      "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-08-13",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 357,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_제주문화살롱_33.5236_126.6104",
+      "name": "제주문화살롱",
+      "region": "조천읍",
+      "type": "gallery",
+      "coordinates": [
+        33.5236,
+        126.6104
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "사진찍기좋은곳",
+        "가족이랑가기좋은곳",
+        "가성비",
+        "새벽운영",
+        "혼자여행좋은곳"
+      ],
+      "trust_score": 0.77,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-02-15"
+      },
+      "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+      "verified": false,
+      "last_updated": "2024-02-15",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 787,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 306,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_제주요가_33.4999_126.6399",
+      "name": "제주요가",
+      "region": "조천읍",
+      "type": "activity",
+      "coordinates": [
+        33.4999,
+        126.6399
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "새벽운영",
+        "자연경관",
+        "현지인맛집",
+        "실내데이트"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.88,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-12-18"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-12-18",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 378,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 246,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 435,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "조천읍_하늘카약_33.5252_126.6218",
+      "name": "하늘카약",
+      "region": "조천읍",
+      "type": "activity",
+      "coordinates": [
+        33.5252,
+        126.6218
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "감성숙소",
+        "노을명소",
+        "사진찍기좋은곳",
+        "실내데이트"
+      ],
+      "trust_score": 0.81,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.71,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-08-19"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2025-08-19",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 185,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 503,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_귤빛농장투어_33.342_126.835",
+      "name": "귤빛농장투어",
+      "region": "표선면",
+      "type": "experience",
+      "coordinates": [
+        33.342,
+        126.835
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "아이동반가능",
+        "감성숙소",
+        "친구랑놀기좋은곳",
+        "자연경관",
+        "문화체험"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.92,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-07-12"
+      },
+      "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+      "verified": true,
+      "last_updated": "2025-07-12",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 769,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 662,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_돌담베이커리_33.3183_126.8513",
+      "name": "돌담베이커리",
+      "region": "표선면",
+      "type": "bakery",
+      "coordinates": [
+        33.3183,
+        126.8513
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "우울할때좋은곳",
+        "실내데이트",
+        "비올때좋은곳",
+        "노을명소",
+        "럭셔리"
+      ],
+      "trust_score": 0.78,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.74,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-13"
+      },
+      "description": "감귤 버터 스콘과 시그니처 케이크가 인기입니다.",
+      "verified": true,
+      "last_updated": "2024-04-13",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 214,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_돌아틀리에_33.3393_126.841",
+      "name": "돌아틀리에",
+      "region": "표선면",
+      "type": "gallery",
+      "coordinates": [
+        33.3393,
+        126.841
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "실내데이트",
+        "우울할때좋은곳",
+        "감성숙소"
+      ],
+      "trust_score": 0.73,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.79,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-09-29"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": true,
+      "last_updated": "2024-09-29",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 504,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_새벽과자점_33.3503_126.8386",
+      "name": "새벽과자점",
+      "region": "표선면",
+      "type": "bakery",
+      "coordinates": [
+        33.3503,
+        126.8386
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "비올때좋은곳",
+        "우울할때좋은곳",
+        "액티비티",
+        "혼자여행좋은곳",
+        "현지인맛집"
+      ],
+      "trust_score": 0.94,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-10-01"
+      },
+      "description": "제철 과일을 활용한 디저트로 유명합니다.",
+      "verified": true,
+      "last_updated": "2024-10-01",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 259,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_섬갤러리_33.3206_126.851",
+      "name": "섬갤러리",
+      "region": "표선면",
+      "type": "gallery",
+      "coordinates": [
+        33.3206,
+        126.851
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "야경좋은곳",
+        "가성비",
+        "친구랑놀기좋은곳",
+        "감성숙소",
+        "문화체험"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.89,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-18"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": true,
+      "last_updated": "2024-03-18",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 642,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 671,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_섬카약_33.3293_126.8462",
+      "name": "섬카약",
+      "region": "표선면",
+      "type": "activity",
+      "coordinates": [
+        33.3293,
+        126.8462
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "사진찍기좋은곳",
+        "감성숙소",
+        "문화체험",
+        "자연경관"
+      ],
+      "trust_score": 0.89,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-09-03"
+      },
+      "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+      "verified": false,
+      "last_updated": "2025-09-03",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 509,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        },
+        {
+          "stop_name": "함덕해수욕장 정류장",
+          "distance_m": 176,
+          "buses": [
+            "101",
+            "102",
+            "201"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 693,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_에코트래킹_33.333_126.843",
+      "name": "에코트래킹",
+      "region": "표선면",
+      "type": "activity",
+      "coordinates": [
+        33.333,
+        126.843
+      ],
+      "price_range": "10000-18000",
+      "tags": [
+        "카페투어",
+        "감성숙소",
+        "가족이랑가기좋은곳",
+        "문화체험"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.81,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-03-31"
+      },
+      "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-03-31",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 361,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_제주뮤지엄_33.334_126.8211",
+      "name": "제주뮤지엄",
+      "region": "표선면",
+      "type": "gallery",
+      "coordinates": [
+        33.334,
+        126.8211
+      ],
+      "price_range": "7000-12000",
+      "tags": [
+        "가성비",
+        "혼자여행좋은곳",
+        "가족이랑가기좋은곳"
+      ],
+      "trust_score": 0.73,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.91,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-08-18"
+      },
+      "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+      "verified": false,
+      "last_updated": "2025-08-18",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 598,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 433,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_푸른식당_33.322_126.8367",
+      "name": "푸른식당",
+      "region": "표선면",
+      "type": "restaurant",
+      "coordinates": [
+        33.322,
+        126.8367
+      ],
+      "price_range": "60000-90000",
+      "tags": [
+        "아이동반가능",
+        "비올때좋은곳",
+        "야경좋은곳",
+        "친구랑놀기좋은곳",
+        "카페투어"
+      ],
+      "trust_score": 0.73,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-08"
+      },
+      "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+      "verified": true,
+      "last_updated": "2025-01-08",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 364,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 462,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_풍년라이프마켓_33.3411_126.8442",
+      "name": "풍년라이프마켓",
+      "region": "표선면",
+      "type": "market",
+      "coordinates": [
+        33.3411,
+        126.8442
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "우울할때좋은곳",
+        "친구랑놀기좋은곳",
+        "가성비"
+      ],
+      "trust_score": 0.76,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.8,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-15"
+      },
+      "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+      "verified": true,
+      "last_updated": "2025-01-15",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 545,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 648,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 707,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_풍년프리마켓_33.3273_126.8165",
+      "name": "풍년프리마켓",
+      "region": "표선면",
+      "type": "market",
+      "coordinates": [
+        33.3273,
+        126.8165
+      ],
+      "price_range": "5000-10000",
+      "tags": [
+        "노을명소",
+        "자연경관",
+        "친구랑놀기좋은곳",
+        "아이동반가능",
+        "문화체험"
+      ],
+      "trust_score": 0.76,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.84,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-06-05"
+      },
+      "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+      "verified": true,
+      "last_updated": "2025-06-05",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 291,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 691,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "표선면_한림프리마켓_33.3231_126.8468",
+      "name": "한림프리마켓",
+      "region": "표선면",
+      "type": "market",
+      "coordinates": [
+        33.3231,
+        126.8468
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "실내데이트",
+        "힐링스팟",
+        "문화체험"
+      ],
+      "trust_score": 0.75,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.78,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-04-04"
+      },
+      "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+      "verified": false,
+      "last_updated": "2024-04-04",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 727,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_돌담파이_33.4085_126.2623",
+      "name": "돌담파이",
+      "region": "한림읍",
+      "type": "bakery",
+      "coordinates": [
+        33.4085,
+        126.2623
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "가성비",
+        "혼자여행좋은곳",
+        "가족이랑가기좋은곳"
+      ],
+      "trust_score": 0.94,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.74,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-12-30"
+      },
+      "description": "감귤 버터 스콘과 시그니처 케이크가 인기입니다.",
+      "verified": true,
+      "last_updated": "2024-12-30",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 313,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_바다파이_33.4194_126.2478",
+      "name": "바다파이",
+      "region": "한림읍",
+      "type": "bakery",
+      "coordinates": [
+        33.4194,
+        126.2478
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "노을명소",
+        "친구랑놀기좋은곳",
+        "문화체험"
+      ],
+      "trust_score": 0.82,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.72,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-12-15"
+      },
+      "description": "제철 과일을 활용한 디저트로 유명합니다.",
+      "verified": true,
+      "last_updated": "2024-12-15",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 706,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_바다펜션_33.3997_126.2629",
+      "name": "바다펜션",
+      "region": "한림읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.3997,
+        126.2629
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "우울할때좋은곳",
+        "친구랑놀기좋은곳",
+        "감성숙소"
+      ],
+      "trust_score": 0.7,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-05-11"
+      },
+      "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+      "verified": true,
+      "last_updated": "2025-05-11",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 641,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 650,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        },
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 183,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_빛아틀리에_33.4174_126.2405",
+      "name": "빛아틀리에",
+      "region": "한림읍",
+      "type": "gallery",
+      "coordinates": [
+        33.4174,
+        126.2405
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "우울할때좋은곳",
+        "가성비",
+        "현지인맛집"
+      ],
+      "trust_score": 0.92,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.92,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-01-28"
+      },
+      "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+      "verified": false,
+      "last_updated": "2025-01-28",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 562,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_새벽버터_33.4279_126.2621",
+      "name": "새벽버터",
+      "region": "한림읍",
+      "type": "cafe",
+      "coordinates": [
+        33.4279,
+        126.2621
+      ],
+      "price_range": "25000-40000",
+      "tags": [
+        "비올때좋은곳",
+        "가족이랑가기좋은곳",
+        "새벽운영",
+        "카페투어"
+      ],
+      "trust_score": 0.75,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.91,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-08-26"
+      },
+      "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+      "verified": false,
+      "last_updated": "2024-08-26",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 471,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_서귀포마켓_33.4221_126.2511",
+      "name": "서귀포마켓",
+      "region": "한림읍",
+      "type": "market",
+      "coordinates": [
+        33.4221,
+        126.2511
+      ],
+      "price_range": "12000-20000",
+      "tags": [
+        "야경좋은곳",
+        "친구랑놀기좋은곳",
+        "아이동반가능"
+      ],
+      "trust_score": 0.77,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.75,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-05-16"
+      },
+      "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+      "verified": true,
+      "last_updated": "2025-05-16",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 757,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 447,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 532,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_섬맛생선구이_33.4016_126.2571",
+      "name": "섬맛생선구이",
+      "region": "한림읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.4016,
+        126.2571
+      ],
+      "price_range": "15000-25000",
+      "tags": [
+        "우울할때좋은곳",
+        "감성숙소",
+        "현지인맛집",
+        "사진찍기좋은곳"
+      ],
+      "trust_score": 0.72,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.73,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-08-02"
+      },
+      "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+      "verified": true,
+      "last_updated": "2024-08-02",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "애월해안도로입구 정류장",
+          "distance_m": 314,
+          "buses": [
+            "202",
+            "784",
+            "820-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_제주갤러리_33.4006_126.2752",
+      "name": "제주갤러리",
+      "region": "한림읍",
+      "type": "gallery",
+      "coordinates": [
+        33.4006,
+        126.2752
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "문화체험",
+        "자연경관",
+        "힐링스팟"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.95,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-01-02"
+      },
+      "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+      "verified": true,
+      "last_updated": "2024-01-02",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "표선해수욕장입구 정류장",
+          "distance_m": 166,
+          "buses": [
+            "212",
+            "281",
+            "231"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_제주게스트하우스_33.4162_126.2618",
+      "name": "제주게스트하우스",
+      "region": "한림읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.4162,
+        126.2618
+      ],
+      "price_range": "40000-60000",
+      "tags": [
+        "카페투어",
+        "새벽운영",
+        "야경좋은곳",
+        "감성숙소",
+        "우울할때좋은곳"
+      ],
+      "trust_score": 0.73,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.81,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-03-27"
+      },
+      "description": "모든 객실에서 노을이 보이는 감성 숙소입니다.",
+      "verified": false,
+      "last_updated": "2025-03-27",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 723,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_제주라운지_33.395_126.252",
+      "name": "제주라운지",
+      "region": "한림읍",
+      "type": "accommodation",
+      "coordinates": [
+        33.395,
+        126.252
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "친구랑놀기좋은곳",
+        "가족이랑가기좋은곳",
+        "사진찍기좋은곳",
+        "럭셔리"
+      ],
+      "trust_score": 0.92,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.79,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-08-30"
+      },
+      "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+      "verified": false,
+      "last_updated": "2024-08-30",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 743,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "중문관광단지입구 정류장",
+          "distance_m": 728,
+          "buses": [
+            "520",
+            "521",
+            "940"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 256,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_제주식당_33.4168_126.2574",
+      "name": "제주식당",
+      "region": "한림읍",
+      "type": "restaurant",
+      "coordinates": [
+        33.4168,
+        126.2574
+      ],
+      "price_range": "8000-15000",
+      "tags": [
+        "비올때좋은곳",
+        "카페투어",
+        "우울할때좋은곳"
+      ],
+      "trust_score": 0.91,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.89,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2024-01-14"
+      },
+      "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+      "verified": false,
+      "last_updated": "2024-01-14",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "성산일출봉입구 정류장",
+          "distance_m": 432,
+          "buses": [
+            "201",
+            "212",
+            "910"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 688,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "한림읍_카멜리아바게트_33.4074_126.2714",
+      "name": "카멜리아바게트",
+      "region": "한림읍",
+      "type": "bakery",
+      "coordinates": [
+        33.4074,
+        126.2714
+      ],
+      "price_range": "30000-50000",
+      "tags": [
+        "가성비",
+        "힐링스팟",
+        "아이동반가능"
+      ],
+      "trust_score": 0.86,
+      "trust_signal": {
+        "source": "업체 직접 입력",
+        "review_density": 0.77,
+        "last_verified_by": "제주AI팀",
+        "last_sync": "2025-04-18"
+      },
+      "description": "제철 과일을 활용한 디저트로 유명합니다.",
+      "verified": true,
+      "last_updated": "2025-04-18",
+      "bus_stops_nearby": [
+        {
+          "stop_name": "하귀초등학교앞 정류장",
+          "distance_m": 274,
+          "buses": [
+            "455",
+            "782",
+            "202"
+          ]
+        },
+        {
+          "stop_name": "한담해변입구 정류장",
+          "distance_m": 595,
+          "buses": [
+            "771",
+            "774",
+            "772"
+          ]
+        },
+        {
+          "stop_name": "서귀포매일올레시장 정류장",
+          "distance_m": 679,
+          "buses": [
+            "520",
+            "510",
+            "531"
+          ]
+        }
+      ]
+    }
+  ]
+}

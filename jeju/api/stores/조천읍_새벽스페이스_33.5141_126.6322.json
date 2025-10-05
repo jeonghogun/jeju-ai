@@ -1,0 +1,56 @@
+{
+  "id": "조천읍_새벽스페이스_33.5141_126.6322",
+  "name": "새벽스페이스",
+  "region": "조천읍",
+  "type": "cafe",
+  "coordinates": [
+    33.5141,
+    126.6322
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "아이동반가능",
+    "실내데이트",
+    "가성비",
+    "문화체험"
+  ],
+  "trust_score": 0.85,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.77,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-05-20"
+  },
+  "description": "감귤 농장의 원두를 사용한 커피와 디저트가 인기입니다.",
+  "verified": false,
+  "last_updated": "2024-05-20",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 194,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 162,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 741,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

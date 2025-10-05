@@ -1,0 +1,55 @@
+{
+  "id": "성산읍_에코트래킹_33.3865_126.8856",
+  "name": "에코트래킹",
+  "region": "성산읍",
+  "type": "activity",
+  "coordinates": [
+    33.3865,
+    126.8856
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "가성비",
+    "현지인맛집",
+    "액티비티"
+  ],
+  "trust_score": 0.89,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.77,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-03"
+  },
+  "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+  "verified": true,
+  "last_updated": "2024-04-03",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 435,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 202,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 746,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

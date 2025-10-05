@@ -1,0 +1,47 @@
+{
+  "id": "안덕면_노을호텔_33.2941_126.3051",
+  "name": "노을호텔",
+  "region": "안덕면",
+  "type": "accommodation",
+  "coordinates": [
+    33.2941,
+    126.3051
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "실내데이트",
+    "자연경관",
+    "현지인맛집",
+    "가성비"
+  ],
+  "trust_score": 0.76,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.71,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-08-31"
+  },
+  "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+  "verified": false,
+  "last_updated": "2025-08-31",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 446,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 247,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

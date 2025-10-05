@@ -1,0 +1,56 @@
+{
+  "id": "서귀포시_한라서핑스쿨_33.2386_126.5818",
+  "name": "한라서핑스쿨",
+  "region": "서귀포시",
+  "type": "activity",
+  "coordinates": [
+    33.2386,
+    126.5818
+  ],
+  "price_range": "20000-30000",
+  "tags": [
+    "우울할때좋은곳",
+    "가족이랑가기좋은곳",
+    "액티비티",
+    "카페투어"
+  ],
+  "trust_score": 0.71,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.74,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-03-18"
+  },
+  "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+  "verified": false,
+  "last_updated": "2025-03-18",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 535,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 336,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 327,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "구좌읍_한라승마_33.532_126.8421",
+  "name": "한라승마",
+  "region": "구좌읍",
+  "type": "activity",
+  "coordinates": [
+    33.532,
+    126.8421
+  ],
+  "price_range": "15000-25000",
+  "tags": [
+    "카페투어",
+    "노을명소",
+    "비올때좋은곳"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.76,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-04-08"
+  },
+  "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+  "verified": false,
+  "last_updated": "2025-04-08",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 435,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 444,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

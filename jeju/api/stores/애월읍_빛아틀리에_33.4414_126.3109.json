@@ -1,0 +1,37 @@
+{
+  "id": "애월읍_빛아틀리에_33.4414_126.3109",
+  "name": "빛아틀리에",
+  "region": "애월읍",
+  "type": "gallery",
+  "coordinates": [
+    33.4414,
+    126.3109
+  ],
+  "price_range": "5000-10000",
+  "tags": [
+    "친구랑놀기좋은곳",
+    "혼자여행좋은곳",
+    "럭셔리"
+  ],
+  "trust_score": 0.95,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.94,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-16"
+  },
+  "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+  "verified": true,
+  "last_updated": "2024-04-16",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 201,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

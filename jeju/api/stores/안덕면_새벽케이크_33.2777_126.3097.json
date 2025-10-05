@@ -1,0 +1,55 @@
+{
+  "id": "안덕면_새벽케이크_33.2777_126.3097",
+  "name": "새벽케이크",
+  "region": "안덕면",
+  "type": "bakery",
+  "coordinates": [
+    33.2777,
+    126.3097
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "아이동반가능",
+    "우울할때좋은곳",
+    "사진찍기좋은곳"
+  ],
+  "trust_score": 0.81,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.82,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-26"
+  },
+  "description": "제철 과일을 활용한 디저트로 유명합니다.",
+  "verified": true,
+  "last_updated": "2025-01-26",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 403,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 738,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 189,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "성산읍_하늘스쿠버_33.3974_126.9042",
+  "name": "하늘스쿠버",
+  "region": "성산읍",
+  "type": "activity",
+  "coordinates": [
+    33.3974,
+    126.9042
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "카페투어",
+    "사진찍기좋은곳",
+    "야경좋은곳",
+    "액티비티",
+    "새벽운영"
+  ],
+  "trust_score": 0.78,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.9,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-11-15"
+  },
+  "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+  "verified": false,
+  "last_updated": "2024-11-15",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 659,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 735,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

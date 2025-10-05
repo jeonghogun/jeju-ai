@@ -1,0 +1,55 @@
+{
+  "id": "조천읍_애월농장투어_33.5475_126.6263",
+  "name": "애월농장투어",
+  "region": "조천읍",
+  "type": "experience",
+  "coordinates": [
+    33.5475,
+    126.6263
+  ],
+  "price_range": "25000-40000",
+  "tags": [
+    "새벽운영",
+    "감성숙소",
+    "액티비티"
+  ],
+  "trust_score": 0.78,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.92,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-07-01"
+  },
+  "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+  "verified": true,
+  "last_updated": "2024-07-01",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 488,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 431,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 294,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

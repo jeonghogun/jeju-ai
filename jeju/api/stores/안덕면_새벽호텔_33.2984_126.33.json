@@ -1,0 +1,47 @@
+{
+  "id": "안덕면_새벽호텔_33.2984_126.33",
+  "name": "새벽호텔",
+  "region": "안덕면",
+  "type": "accommodation",
+  "coordinates": [
+    33.2984,
+    126.33
+  ],
+  "price_range": "25000-40000",
+  "tags": [
+    "액티비티",
+    "야경좋은곳",
+    "새벽운영",
+    "자연경관"
+  ],
+  "trust_score": 0.74,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.87,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-03-16"
+  },
+  "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+  "verified": false,
+  "last_updated": "2024-03-16",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 718,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 491,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

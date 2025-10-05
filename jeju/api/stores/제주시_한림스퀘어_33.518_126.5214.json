@@ -1,0 +1,47 @@
+{
+  "id": "제주시_한림스퀘어_33.518_126.5214",
+  "name": "한림스퀘어",
+  "region": "제주시",
+  "type": "market",
+  "coordinates": [
+    33.518,
+    126.5214
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "아이동반가능",
+    "노을명소",
+    "가족이랑가기좋은곳",
+    "액티비티"
+  ],
+  "trust_score": 0.93,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.91,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-26"
+  },
+  "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+  "verified": false,
+  "last_updated": "2025-01-26",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 348,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 725,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

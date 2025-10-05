@@ -1,0 +1,57 @@
+{
+  "id": "구좌읍_섬스튜디오_33.5182_126.8703",
+  "name": "섬스튜디오",
+  "region": "구좌읍",
+  "type": "gallery",
+  "coordinates": [
+    33.5182,
+    126.8703
+  ],
+  "price_range": "20000-30000",
+  "tags": [
+    "비올때좋은곳",
+    "새벽운영",
+    "문화체험",
+    "우울할때좋은곳",
+    "가족이랑가기좋은곳"
+  ],
+  "trust_score": 0.85,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.78,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-11-05"
+  },
+  "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+  "verified": true,
+  "last_updated": "2024-11-05",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 508,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 432,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 289,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

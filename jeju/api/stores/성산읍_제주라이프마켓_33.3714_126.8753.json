@@ -1,0 +1,38 @@
+{
+  "id": "성산읍_제주라이프마켓_33.3714_126.8753",
+  "name": "제주라이프마켓",
+  "region": "성산읍",
+  "type": "market",
+  "coordinates": [
+    33.3714,
+    126.8753
+  ],
+  "price_range": "15000-25000",
+  "tags": [
+    "가성비",
+    "문화체험",
+    "비올때좋은곳",
+    "야경좋은곳"
+  ],
+  "trust_score": 0.78,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.75,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-04-15"
+  },
+  "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+  "verified": true,
+  "last_updated": "2025-04-15",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 342,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

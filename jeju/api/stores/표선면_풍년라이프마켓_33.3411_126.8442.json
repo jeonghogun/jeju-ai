@@ -1,0 +1,55 @@
+{
+  "id": "표선면_풍년라이프마켓_33.3411_126.8442",
+  "name": "풍년라이프마켓",
+  "region": "표선면",
+  "type": "market",
+  "coordinates": [
+    33.3411,
+    126.8442
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "우울할때좋은곳",
+    "친구랑놀기좋은곳",
+    "가성비"
+  ],
+  "trust_score": 0.76,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.8,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-15"
+  },
+  "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+  "verified": true,
+  "last_updated": "2025-01-15",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 545,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 648,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 707,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

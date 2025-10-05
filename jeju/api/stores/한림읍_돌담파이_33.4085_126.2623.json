@@ -1,0 +1,38 @@
+{
+  "id": "한림읍_돌담파이_33.4085_126.2623",
+  "name": "돌담파이",
+  "region": "한림읍",
+  "type": "bakery",
+  "coordinates": [
+    33.4085,
+    126.2623
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "친구랑놀기좋은곳",
+    "가성비",
+    "혼자여행좋은곳",
+    "가족이랑가기좋은곳"
+  ],
+  "trust_score": 0.94,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.74,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-12-30"
+  },
+  "description": "감귤 버터 스콘과 시그니처 케이크가 인기입니다.",
+  "verified": true,
+  "last_updated": "2024-12-30",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 313,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

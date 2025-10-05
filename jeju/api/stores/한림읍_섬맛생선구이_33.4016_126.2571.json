@@ -1,0 +1,38 @@
+{
+  "id": "한림읍_섬맛생선구이_33.4016_126.2571",
+  "name": "섬맛생선구이",
+  "region": "한림읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.4016,
+    126.2571
+  ],
+  "price_range": "15000-25000",
+  "tags": [
+    "우울할때좋은곳",
+    "감성숙소",
+    "현지인맛집",
+    "사진찍기좋은곳"
+  ],
+  "trust_score": 0.72,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.73,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-08-02"
+  },
+  "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-08-02",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 314,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

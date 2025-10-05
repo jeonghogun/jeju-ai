@@ -1,0 +1,46 @@
+{
+  "id": "성산읍_감귤갤러리_33.3716_126.8774",
+  "name": "감귤갤러리",
+  "region": "성산읍",
+  "type": "gallery",
+  "coordinates": [
+    33.3716,
+    126.8774
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "실내데이트",
+    "야경좋은곳",
+    "현지인맛집"
+  ],
+  "trust_score": 0.73,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.74,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-07"
+  },
+  "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+  "verified": true,
+  "last_updated": "2025-01-07",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 553,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 157,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

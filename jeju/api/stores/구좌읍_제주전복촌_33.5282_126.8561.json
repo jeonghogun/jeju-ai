@@ -1,0 +1,57 @@
+{
+  "id": "구좌읍_제주전복촌_33.5282_126.8561",
+  "name": "제주전복촌",
+  "region": "구좌읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.5282,
+    126.8561
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "혼자여행좋은곳",
+    "문화체험",
+    "카페투어",
+    "친구랑놀기좋은곳",
+    "자연경관"
+  ],
+  "trust_score": 0.85,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.76,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-25"
+  },
+  "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+  "verified": true,
+  "last_updated": "2024-04-25",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 601,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 298,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 375,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

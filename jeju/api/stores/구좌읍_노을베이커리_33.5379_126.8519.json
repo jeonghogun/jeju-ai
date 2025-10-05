@@ -1,0 +1,56 @@
+{
+  "id": "구좌읍_노을베이커리_33.5379_126.8519",
+  "name": "노을베이커리",
+  "region": "구좌읍",
+  "type": "cafe",
+  "coordinates": [
+    33.5379,
+    126.8519
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "친구랑놀기좋은곳",
+    "아이동반가능",
+    "야경좋은곳",
+    "가성비"
+  ],
+  "trust_score": 0.83,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.73,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-10-04"
+  },
+  "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+  "verified": true,
+  "last_updated": "2024-10-04",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 212,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 599,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 460,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "type": "bus_network",
+  "updated_at": "2025-10-05",
+  "route_count": 20,
+  "routes": [
+    {
+      "bus_no": "101",
+      "origin": "제주시외버스터미널",
+      "destination": "함덕해수욕장",
+      "via": [
+        "용연다리"
+      ],
+      "interval_min": 18,
+      "operating_hours": "06:00-22:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "102",
+      "origin": "함덕해수욕장",
+      "destination": "세화환승정류장",
+      "via": [
+        "김녕해수욕장"
+      ],
+      "interval_min": 30,
+      "operating_hours": "06:30-22:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "201",
+      "origin": "제주시외버스터미널",
+      "destination": "성산일출봉",
+      "via": [
+        "함덕해수욕장",
+        "세화"
+      ],
+      "interval_min": 35,
+      "operating_hours": "05:30-22:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "202",
+      "origin": "애월읍사무소",
+      "destination": "제주시외버스터미널",
+      "via": [
+        "하귀초등학교",
+        "이호테우해변"
+      ],
+      "interval_min": 30,
+      "operating_hours": "06:00-22:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "212",
+      "origin": "성산일출봉",
+      "destination": "표선면사무소",
+      "via": [
+        "섭지코지"
+      ],
+      "interval_min": 32,
+      "operating_hours": "06:00-21:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "231",
+      "origin": "서귀포매일올레시장",
+      "destination": "표선면사무소",
+      "via": [
+        "남원읍"
+      ],
+      "interval_min": 40,
+      "operating_hours": "06:00-21:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "281",
+      "origin": "남원읍사무소",
+      "destination": "표선해수욕장",
+      "via": [
+        "남원포구"
+      ],
+      "interval_min": 28,
+      "operating_hours": "06:00-21:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "455",
+      "origin": "제주국제공항",
+      "destination": "한림읍",
+      "via": [
+        "애월해안도로"
+      ],
+      "interval_min": 35,
+      "operating_hours": "05:30-22:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "510",
+      "origin": "서귀포매일올레시장",
+      "destination": "천지연폭포",
+      "via": [
+        "이중섭거리"
+      ],
+      "interval_min": 15,
+      "operating_hours": "07:00-23:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "520",
+      "origin": "서귀포매일올레시장",
+      "destination": "중문관광단지",
+      "via": [
+        "천지연폭포"
+      ],
+      "interval_min": 25,
+      "operating_hours": "06:30-22:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "521",
+      "origin": "중문관광단지",
+      "destination": "천제연폭포",
+      "via": [
+        "중문색달해수욕장"
+      ],
+      "interval_min": 10,
+      "operating_hours": "08:00-21:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "531",
+      "origin": "서귀포매일올레시장",
+      "destination": "정방폭포",
+      "via": [
+        "새연교"
+      ],
+      "interval_min": 18,
+      "operating_hours": "07:00-23:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "771",
+      "origin": "애월버스터미널",
+      "destination": "한담해변",
+      "via": [
+        "곽지해수욕장"
+      ],
+      "interval_min": 18,
+      "operating_hours": "07:00-23:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "772",
+      "origin": "제주시청",
+      "destination": "한담해변",
+      "via": [
+        "이호테우해변"
+      ],
+      "interval_min": 28,
+      "operating_hours": "06:30-21:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "774",
+      "origin": "곽지해수욕장",
+      "destination": "한림공원",
+      "via": [
+        "협재해수욕장"
+      ],
+      "interval_min": 20,
+      "operating_hours": "08:00-22:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "782",
+      "origin": "이호테우해변",
+      "destination": "하귀",
+      "via": [
+        "애월해안도로"
+      ],
+      "interval_min": 26,
+      "operating_hours": "07:00-23:00",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "784",
+      "origin": "제주시외버스터미널",
+      "destination": "협재해수욕장",
+      "via": [
+        "한림항",
+        "금릉해수욕장"
+      ],
+      "interval_min": 25,
+      "operating_hours": "06:30-22:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "820-1",
+      "origin": "한림항",
+      "destination": "곽지해변",
+      "via": [
+        "애월해안도로"
+      ],
+      "interval_min": 40,
+      "operating_hours": "07:00-21:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "910",
+      "origin": "성산항",
+      "destination": "섭지코지",
+      "via": [
+        "광치기해변"
+      ],
+      "interval_min": 22,
+      "operating_hours": "07:30-20:30",
+      "updated_at": "2025-10-05"
+    },
+    {
+      "bus_no": "940",
+      "origin": "중문관광단지",
+      "destination": "오설록티뮤지엄",
+      "via": [
+        "환상숲곶자왈"
+      ],
+      "interval_min": 22,
+      "operating_hours": "07:30-21:30",
+      "updated_at": "2025-10-05"
+    }
+  ],
+  "stops": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "buses": [
+        {
+          "bus_no": "202",
+          "interval_min": 30
+        },
+        {
+          "bus_no": "784",
+          "interval_min": 25
+        },
+        {
+          "bus_no": "820-1",
+          "interval_min": 40
+        }
+      ],
+      "updated_at": "2025-10-05"
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "buses": [
+        {
+          "bus_no": "771",
+          "interval_min": 18
+        },
+        {
+          "bus_no": "774",
+          "interval_min": 20
+        },
+        {
+          "bus_no": "772",
+          "interval_min": 28
+        }
+      ],
+      "updated_at": "2025-10-05"
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "buses": [
+        {
+          "bus_no": "455",
+          "interval_min": 35
+        },
+        {
+          "bus_no": "782",
+          "interval_min": 26
+        },
+        {
+          "bus_no": "202",
+          "interval_min": 30
+        }
+      ],
+      "updated_at": "2025-10-05"
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "buses": [
+        {
+          "bus_no": "201",
+          "interval_min": 80
+        },
+        {
+          "bus_no": "212",
+          "interval_min": 32
+        },
+        {
+          "bus_no": "910",
+          "interval_min": 22
+        }
+      ],
+      "updated_at": "2025-10-05"
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "buses": [
+        {
+          "bus_no": "520",
+          "interval_min": 25
+        },
+        {
+          "bus_no": "510",
+          "interval_min": 15
+        },
+        {
+          "bus_no": "531",
+          "interval_min": 18
+        }
+      ],
+      "updated_at": "2025-10-05"
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "buses": [
+        {
+          "bus_no": "520",
+          "interval_min": 25
+        },
+        {
+          "bus_no": "521",
+          "interval_min": 10
+        },
+        {
+          "bus_no": "940",
+          "interval_min": 22
+        }
+      ],
+      "updated_at": "2025-10-05"
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "buses": [
+        {
+          "bus_no": "101",
+          "interval_min": 18
+        },
+        {
+          "bus_no": "102",
+          "interval_min": 30
+        },
+        {
+          "bus_no": "201",
+          "interval_min": 35
+        }
+      ],
+      "updated_at": "2025-10-05"
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "buses": [
+        {
+          "bus_no": "212",
+          "interval_min": 32
+        },
+        {
+          "bus_no": "281",
+          "interval_min": 28
+        },
+        {
+          "bus_no": "231",
+          "interval_min": 40
+        }
+      ],
+      "updated_at": "2025-10-05"
+    }
+  ]
+}

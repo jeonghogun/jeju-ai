@@ -1,0 +1,39 @@
+{
+  "id": "성산읍_푸른정식_33.3776_126.8762",
+  "name": "푸른정식",
+  "region": "성산읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.3776,
+    126.8762
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "야경좋은곳",
+    "혼자여행좋은곳",
+    "감성숙소",
+    "아이동반가능",
+    "액티비티"
+  ],
+  "trust_score": 0.7,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.95,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-08-29"
+  },
+  "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-08-29",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 526,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

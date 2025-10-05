@@ -1,0 +1,56 @@
+{
+  "id": "구좌읍_바람버터_33.508_126.8668",
+  "name": "바람버터",
+  "region": "구좌읍",
+  "type": "cafe",
+  "coordinates": [
+    33.508,
+    126.8668
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "액티비티",
+    "아이동반가능",
+    "럭셔리",
+    "새벽운영"
+  ],
+  "trust_score": 0.73,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.83,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-15"
+  },
+  "description": "감귤 농장의 원두를 사용한 커피와 디저트가 인기입니다.",
+  "verified": true,
+  "last_updated": "2024-04-15",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 522,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 505,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 723,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

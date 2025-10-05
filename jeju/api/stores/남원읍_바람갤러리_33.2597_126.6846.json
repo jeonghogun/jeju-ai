@@ -1,0 +1,47 @@
+{
+  "id": "남원읍_바람갤러리_33.2597_126.6846",
+  "name": "바람갤러리",
+  "region": "남원읍",
+  "type": "gallery",
+  "coordinates": [
+    33.2597,
+    126.6846
+  ],
+  "price_range": "15000-25000",
+  "tags": [
+    "문화체험",
+    "사진찍기좋은곳",
+    "혼자여행좋은곳",
+    "자연경관"
+  ],
+  "trust_score": 0.87,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.81,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-02"
+  },
+  "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+  "verified": true,
+  "last_updated": "2024-04-02",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 247,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 312,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

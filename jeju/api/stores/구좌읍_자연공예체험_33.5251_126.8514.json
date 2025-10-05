@@ -1,0 +1,55 @@
+{
+  "id": "구좌읍_자연공예체험_33.5251_126.8514",
+  "name": "자연공예체험",
+  "region": "구좌읍",
+  "type": "experience",
+  "coordinates": [
+    33.5251,
+    126.8514
+  ],
+  "price_range": "15000-25000",
+  "tags": [
+    "카페투어",
+    "액티비티",
+    "야경좋은곳"
+  ],
+  "trust_score": 0.86,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.73,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-02-15"
+  },
+  "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+  "verified": true,
+  "last_updated": "2024-02-15",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 544,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 276,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 682,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

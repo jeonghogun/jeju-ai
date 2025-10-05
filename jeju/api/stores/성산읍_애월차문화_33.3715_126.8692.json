@@ -1,0 +1,48 @@
+{
+  "id": "성산읍_애월차문화_33.3715_126.8692",
+  "name": "애월차문화",
+  "region": "성산읍",
+  "type": "experience",
+  "coordinates": [
+    33.3715,
+    126.8692
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "감성숙소",
+    "가족이랑가기좋은곳",
+    "혼자여행좋은곳",
+    "액티비티",
+    "비올때좋은곳"
+  ],
+  "trust_score": 0.72,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.84,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-09-25"
+  },
+  "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+  "verified": false,
+  "last_updated": "2025-09-25",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 547,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 364,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

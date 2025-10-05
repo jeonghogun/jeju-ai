@@ -1,0 +1,47 @@
+{
+  "id": "구좌읍_돌담빌라_33.5205_126.8677",
+  "name": "돌담빌라",
+  "region": "구좌읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.5205,
+    126.8677
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "혼자여행좋은곳",
+    "럭셔리",
+    "아이동반가능",
+    "가성비"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.93,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-05-04"
+  },
+  "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+  "verified": false,
+  "last_updated": "2025-05-04",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 479,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 544,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

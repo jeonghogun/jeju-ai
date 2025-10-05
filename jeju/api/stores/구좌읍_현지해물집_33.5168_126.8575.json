@@ -1,0 +1,47 @@
+{
+  "id": "구좌읍_현지해물집_33.5168_126.8575",
+  "name": "현지해물집",
+  "region": "구좌읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.5168,
+    126.8575
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "자연경관",
+    "비올때좋은곳",
+    "야경좋은곳",
+    "감성숙소"
+  ],
+  "trust_score": 0.84,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.78,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-03-21"
+  },
+  "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+  "verified": true,
+  "last_updated": "2025-03-21",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 685,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 445,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

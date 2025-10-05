@@ -1,0 +1,37 @@
+{
+  "id": "한림읍_제주갤러리_33.4006_126.2752",
+  "name": "제주갤러리",
+  "region": "한림읍",
+  "type": "gallery",
+  "coordinates": [
+    33.4006,
+    126.2752
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "문화체험",
+    "자연경관",
+    "힐링스팟"
+  ],
+  "trust_score": 0.91,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.95,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-01-02"
+  },
+  "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+  "verified": true,
+  "last_updated": "2024-01-02",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 166,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

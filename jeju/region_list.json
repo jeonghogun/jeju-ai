@@ -1,0 +1,627 @@
+{
+  "type": "region_index",
+  "updated_at": "2025-10-05",
+  "region_count": 10,
+  "regions": {
+    "애월읍": [
+      {
+        "store_id": "애월읍_돌아트랩_33.4573_126.3242",
+        "store_name": "돌아트랩",
+        "type": "gallery"
+      },
+      {
+        "store_id": "애월읍_바다바게트_33.4843_126.3035",
+        "store_name": "바다바게트",
+        "type": "bakery"
+      },
+      {
+        "store_id": "애월읍_바람아트랩_33.4441_126.316",
+        "store_name": "바람아트랩",
+        "type": "gallery"
+      },
+      {
+        "store_id": "애월읍_빛아틀리에_33.4414_126.3109",
+        "store_name": "빛아틀리에",
+        "type": "gallery"
+      },
+      {
+        "store_id": "애월읍_새벽라운지_33.476_126.305",
+        "store_name": "새벽라운지",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "애월읍_새벽스테이_33.4429_126.3011",
+        "store_name": "새벽스테이",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "애월읍_소금케이크_33.4662_126.3186",
+        "store_name": "소금케이크",
+        "type": "bakery"
+      },
+      {
+        "store_id": "애월읍_애월향수공방_33.4507_126.2881",
+        "store_name": "애월향수공방",
+        "type": "experience"
+      },
+      {
+        "store_id": "애월읍_우도전시관_33.474_126.2935",
+        "store_name": "우도전시관",
+        "type": "gallery"
+      },
+      {
+        "store_id": "애월읍_제주정식_33.4558_126.3321",
+        "store_name": "제주정식",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "애월읍_제주펜션_33.4539_126.2908",
+        "store_name": "제주펜션",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "애월읍_한림바자_33.4594_126.3036",
+        "store_name": "한림바자",
+        "type": "market"
+      }
+    ],
+    "한림읍": [
+      {
+        "store_id": "한림읍_돌담파이_33.4085_126.2623",
+        "store_name": "돌담파이",
+        "type": "bakery"
+      },
+      {
+        "store_id": "한림읍_바다파이_33.4194_126.2478",
+        "store_name": "바다파이",
+        "type": "bakery"
+      },
+      {
+        "store_id": "한림읍_바다펜션_33.3997_126.2629",
+        "store_name": "바다펜션",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "한림읍_빛아틀리에_33.4174_126.2405",
+        "store_name": "빛아틀리에",
+        "type": "gallery"
+      },
+      {
+        "store_id": "한림읍_새벽버터_33.4279_126.2621",
+        "store_name": "새벽버터",
+        "type": "cafe"
+      },
+      {
+        "store_id": "한림읍_서귀포마켓_33.4221_126.2511",
+        "store_name": "서귀포마켓",
+        "type": "market"
+      },
+      {
+        "store_id": "한림읍_섬맛생선구이_33.4016_126.2571",
+        "store_name": "섬맛생선구이",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "한림읍_제주갤러리_33.4006_126.2752",
+        "store_name": "제주갤러리",
+        "type": "gallery"
+      },
+      {
+        "store_id": "한림읍_제주게스트하우스_33.4162_126.2618",
+        "store_name": "제주게스트하우스",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "한림읍_제주라운지_33.395_126.252",
+        "store_name": "제주라운지",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "한림읍_제주식당_33.4168_126.2574",
+        "store_name": "제주식당",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "한림읍_카멜리아바게트_33.4074_126.2714",
+        "store_name": "카멜리아바게트",
+        "type": "bakery"
+      }
+    ],
+    "조천읍": [
+      {
+        "store_id": "조천읍_감귤호텔_33.5144_126.6532",
+        "store_name": "감귤호텔",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "조천읍_귤빛승마_33.5469_126.6303",
+        "store_name": "귤빛승마",
+        "type": "experience"
+      },
+      {
+        "store_id": "조천읍_돌하르방전복촌_33.504_126.625",
+        "store_name": "돌하르방전복촌",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "조천읍_바다리조트_33.5526_126.6301",
+        "store_name": "바다리조트",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "조천읍_새벽스페이스_33.5141_126.6322",
+        "store_name": "새벽스페이스",
+        "type": "cafe"
+      },
+      {
+        "store_id": "조천읍_새벽커피_33.5199_126.639",
+        "store_name": "새벽커피",
+        "type": "cafe"
+      },
+      {
+        "store_id": "조천읍_소길어촌체험_33.504_126.6311",
+        "store_name": "소길어촌체험",
+        "type": "experience"
+      },
+      {
+        "store_id": "조천읍_애월농장투어_33.5475_126.6263",
+        "store_name": "애월농장투어",
+        "type": "experience"
+      },
+      {
+        "store_id": "조천읍_오름서핑스쿨_33.5283_126.6377",
+        "store_name": "오름서핑스쿨",
+        "type": "activity"
+      },
+      {
+        "store_id": "조천읍_제주문화살롱_33.5236_126.6104",
+        "store_name": "제주문화살롱",
+        "type": "gallery"
+      },
+      {
+        "store_id": "조천읍_제주요가_33.4999_126.6399",
+        "store_name": "제주요가",
+        "type": "activity"
+      },
+      {
+        "store_id": "조천읍_하늘카약_33.5252_126.6218",
+        "store_name": "하늘카약",
+        "type": "activity"
+      }
+    ],
+    "성산읍": [
+      {
+        "store_id": "성산읍_감귤갤러리_33.3716_126.8774",
+        "store_name": "감귤갤러리",
+        "type": "gallery"
+      },
+      {
+        "store_id": "성산읍_섬패러글라이딩_33.4028_126.8689",
+        "store_name": "섬패러글라이딩",
+        "type": "activity"
+      },
+      {
+        "store_id": "성산읍_소길도예공방_33.3987_126.8993",
+        "store_name": "소길도예공방",
+        "type": "experience"
+      },
+      {
+        "store_id": "성산읍_애월차문화_33.3715_126.8692",
+        "store_name": "애월차문화",
+        "type": "experience"
+      },
+      {
+        "store_id": "성산읍_에코트래킹_33.3865_126.8856",
+        "store_name": "에코트래킹",
+        "type": "activity"
+      },
+      {
+        "store_id": "성산읍_제주라이프마켓_33.3714_126.8753",
+        "store_name": "제주라이프마켓",
+        "type": "market"
+      },
+      {
+        "store_id": "성산읍_제주숲체험_33.405_126.871",
+        "store_name": "제주숲체험",
+        "type": "activity"
+      },
+      {
+        "store_id": "성산읍_제주정식_33.3978_126.8913",
+        "store_name": "제주정식",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "성산읍_제주펜션_33.3799_126.8686",
+        "store_name": "제주펜션",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "성산읍_푸른정식_33.3776_126.8762",
+        "store_name": "푸른정식",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "성산읍_하늘스쿠버_33.3974_126.9042",
+        "store_name": "하늘스쿠버",
+        "type": "activity"
+      },
+      {
+        "store_id": "성산읍_현지갈치_33.3929_126.8579",
+        "store_name": "현지갈치",
+        "type": "restaurant"
+      }
+    ],
+    "표선면": [
+      {
+        "store_id": "표선면_귤빛농장투어_33.342_126.835",
+        "store_name": "귤빛농장투어",
+        "type": "experience"
+      },
+      {
+        "store_id": "표선면_돌담베이커리_33.3183_126.8513",
+        "store_name": "돌담베이커리",
+        "type": "bakery"
+      },
+      {
+        "store_id": "표선면_돌아틀리에_33.3393_126.841",
+        "store_name": "돌아틀리에",
+        "type": "gallery"
+      },
+      {
+        "store_id": "표선면_새벽과자점_33.3503_126.8386",
+        "store_name": "새벽과자점",
+        "type": "bakery"
+      },
+      {
+        "store_id": "표선면_섬갤러리_33.3206_126.851",
+        "store_name": "섬갤러리",
+        "type": "gallery"
+      },
+      {
+        "store_id": "표선면_섬카약_33.3293_126.8462",
+        "store_name": "섬카약",
+        "type": "activity"
+      },
+      {
+        "store_id": "표선면_에코트래킹_33.333_126.843",
+        "store_name": "에코트래킹",
+        "type": "activity"
+      },
+      {
+        "store_id": "표선면_제주뮤지엄_33.334_126.8211",
+        "store_name": "제주뮤지엄",
+        "type": "gallery"
+      },
+      {
+        "store_id": "표선면_푸른식당_33.322_126.8367",
+        "store_name": "푸른식당",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "표선면_풍년라이프마켓_33.3411_126.8442",
+        "store_name": "풍년라이프마켓",
+        "type": "market"
+      },
+      {
+        "store_id": "표선면_풍년프리마켓_33.3273_126.8165",
+        "store_name": "풍년프리마켓",
+        "type": "market"
+      },
+      {
+        "store_id": "표선면_한림프리마켓_33.3231_126.8468",
+        "store_name": "한림프리마켓",
+        "type": "market"
+      }
+    ],
+    "남원읍": [
+      {
+        "store_id": "남원읍_감귤갤러리_33.2755_126.6731",
+        "store_name": "감귤갤러리",
+        "type": "gallery"
+      },
+      {
+        "store_id": "남원읍_귤빛농장투어_33.2973_126.6898",
+        "store_name": "귤빛농장투어",
+        "type": "experience"
+      },
+      {
+        "store_id": "남원읍_귤빛쿠킹클래스_33.2605_126.6923",
+        "store_name": "귤빛쿠킹클래스",
+        "type": "experience"
+      },
+      {
+        "store_id": "남원읍_돌담풀빌라_33.2595_126.6946",
+        "store_name": "돌담풀빌라",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "남원읍_바람갤러리_33.2597_126.6846",
+        "store_name": "바람갤러리",
+        "type": "gallery"
+      },
+      {
+        "store_id": "남원읍_바람문화살롱_33.2935_126.6809",
+        "store_name": "바람문화살롱",
+        "type": "gallery"
+      },
+      {
+        "store_id": "남원읍_새벽살롱_33.2882_126.6727",
+        "store_name": "새벽살롱",
+        "type": "cafe"
+      },
+      {
+        "store_id": "남원읍_제주승마_33.2595_126.6714",
+        "store_name": "제주승마",
+        "type": "activity"
+      },
+      {
+        "store_id": "남원읍_카멜리아과자점_33.2766_126.68",
+        "store_name": "카멜리아과자점",
+        "type": "bakery"
+      },
+      {
+        "store_id": "남원읍_파도전시관_33.2897_126.7048",
+        "store_name": "파도전시관",
+        "type": "gallery"
+      },
+      {
+        "store_id": "남원읍_풍년라이프마켓_33.284_126.7062",
+        "store_name": "풍년라이프마켓",
+        "type": "market"
+      },
+      {
+        "store_id": "남원읍_현지시장_33.2712_126.6706",
+        "store_name": "현지시장",
+        "type": "market"
+      }
+    ],
+    "서귀포시": [
+      {
+        "store_id": "서귀포시_동문스퀘어_33.2673_126.5584",
+        "store_name": "동문스퀘어",
+        "type": "market"
+      },
+      {
+        "store_id": "서귀포시_따뜻한스페이스_33.2598_126.5861",
+        "store_name": "따뜻한스페이스",
+        "type": "cafe"
+      },
+      {
+        "store_id": "서귀포시_소금브레드_33.2534_126.5608",
+        "store_name": "소금브레드",
+        "type": "bakery"
+      },
+      {
+        "store_id": "서귀포시_에코요가_33.26_126.5581",
+        "store_name": "에코요가",
+        "type": "activity"
+      },
+      {
+        "store_id": "서귀포시_오름서핑스쿨_33.2549_126.5469",
+        "store_name": "오름서핑스쿨",
+        "type": "activity"
+      },
+      {
+        "store_id": "서귀포시_오름트래킹_33.2532_126.5744",
+        "store_name": "오름트래킹",
+        "type": "activity"
+      },
+      {
+        "store_id": "서귀포시_제주스튜디오_33.2379_126.5451",
+        "store_name": "제주스튜디오",
+        "type": "gallery"
+      },
+      {
+        "store_id": "서귀포시_푸른갈치_33.2365_126.5649",
+        "store_name": "푸른갈치",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "서귀포시_하귤펜션_33.243_126.5775",
+        "store_name": "하귤펜션",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "서귀포시_하늘요가_33.2535_126.589",
+        "store_name": "하늘요가",
+        "type": "activity"
+      },
+      {
+        "store_id": "서귀포시_한라서핑스쿨_33.2386_126.5818",
+        "store_name": "한라서핑스쿨",
+        "type": "activity"
+      },
+      {
+        "store_id": "서귀포시_한림마켓_33.2508_126.5749",
+        "store_name": "한림마켓",
+        "type": "market"
+      }
+    ],
+    "제주시": [
+      {
+        "store_id": "제주시_돌담라운지_33.4763_126.5432",
+        "store_name": "돌담라운지",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "제주시_돌담어촌체험_33.4735_126.5215",
+        "store_name": "돌담어촌체험",
+        "type": "experience"
+      },
+      {
+        "store_id": "제주시_돌하르방밥상_33.5042_126.5444",
+        "store_name": "돌하르방밥상",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "제주시_바다해물집_33.4889_126.5381",
+        "store_name": "바다해물집",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "제주시_섬맛밥상_33.5256_126.5403",
+        "store_name": "섬맛밥상",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "제주시_은하스테이_33.501_126.5238",
+        "store_name": "은하스테이",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "제주시_제주카약_33.5018_126.5475",
+        "store_name": "제주카약",
+        "type": "activity"
+      },
+      {
+        "store_id": "제주시_한라승마_33.5111_126.5092",
+        "store_name": "한라승마",
+        "type": "experience"
+      },
+      {
+        "store_id": "제주시_한림바자_33.5062_126.5232",
+        "store_name": "한림바자",
+        "type": "market"
+      },
+      {
+        "store_id": "제주시_한림스퀘어_33.518_126.5214",
+        "store_name": "한림스퀘어",
+        "type": "market"
+      },
+      {
+        "store_id": "제주시_한림프리마켓_33.5238_126.5204",
+        "store_name": "한림프리마켓",
+        "type": "market"
+      },
+      {
+        "store_id": "제주시_현지살롱_33.5074_126.5453",
+        "store_name": "현지살롱",
+        "type": "market"
+      }
+    ],
+    "구좌읍": [
+      {
+        "store_id": "구좌읍_노을베이커리_33.5379_126.8519",
+        "store_name": "노을베이커리",
+        "type": "cafe"
+      },
+      {
+        "store_id": "구좌읍_노을스테이_33.541_126.8688",
+        "store_name": "노을스테이",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "구좌읍_달빛브레드_33.5436_126.8631",
+        "store_name": "달빛브레드",
+        "type": "bakery"
+      },
+      {
+        "store_id": "구좌읍_돌담빌라_33.5205_126.8677",
+        "store_name": "돌담빌라",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "구좌읍_돌문화살롱_33.5105_126.8411",
+        "store_name": "돌문화살롱",
+        "type": "gallery"
+      },
+      {
+        "store_id": "구좌읍_바람버터_33.508_126.8668",
+        "store_name": "바람버터",
+        "type": "cafe"
+      },
+      {
+        "store_id": "구좌읍_섬스튜디오_33.5182_126.8703",
+        "store_name": "섬스튜디오",
+        "type": "gallery"
+      },
+      {
+        "store_id": "구좌읍_자연공예체험_33.5251_126.8514",
+        "store_name": "자연공예체험",
+        "type": "experience"
+      },
+      {
+        "store_id": "구좌읍_제주전복촌_33.5282_126.8561",
+        "store_name": "제주전복촌",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "구좌읍_한라승마_33.532_126.8421",
+        "store_name": "한라승마",
+        "type": "activity"
+      },
+      {
+        "store_id": "구좌읍_해풍밀면_33.5075_126.8679",
+        "store_name": "해풍밀면",
+        "type": "restaurant"
+      },
+      {
+        "store_id": "구좌읍_현지해물집_33.5168_126.8575",
+        "store_name": "현지해물집",
+        "type": "restaurant"
+      }
+    ],
+    "안덕면": [
+      {
+        "store_id": "안덕면_감귤펜션_33.2999_126.3215",
+        "store_name": "감귤펜션",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "안덕면_노을호텔_33.2941_126.3051",
+        "store_name": "노을호텔",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "안덕면_돌담케이크_33.3069_126.3294",
+        "store_name": "돌담케이크",
+        "type": "bakery"
+      },
+      {
+        "store_id": "안덕면_새벽케이크_33.2777_126.3097",
+        "store_name": "새벽케이크",
+        "type": "bakery"
+      },
+      {
+        "store_id": "안덕면_새벽호텔_33.2984_126.33",
+        "store_name": "새벽호텔",
+        "type": "accommodation"
+      },
+      {
+        "store_id": "안덕면_섬카약_33.3068_126.3286",
+        "store_name": "섬카약",
+        "type": "activity"
+      },
+      {
+        "store_id": "안덕면_오일프리마켓_33.2771_126.3161",
+        "store_name": "오일프리마켓",
+        "type": "market"
+      },
+      {
+        "store_id": "안덕면_우도갤러리_33.2711_126.3387",
+        "store_name": "우도갤러리",
+        "type": "gallery"
+      },
+      {
+        "store_id": "안덕면_제주카약_33.2725_126.3237",
+        "store_name": "제주카약",
+        "type": "activity"
+      },
+      {
+        "store_id": "안덕면_제주향수공방_33.294_126.304",
+        "store_name": "제주향수공방",
+        "type": "experience"
+      },
+      {
+        "store_id": "안덕면_카페살롱_33.2719_126.3422",
+        "store_name": "카페살롱",
+        "type": "cafe"
+      },
+      {
+        "store_id": "안덕면_하늘스쿠버_33.2882_126.333",
+        "store_name": "하늘스쿠버",
+        "type": "activity"
+      }
+    ]
+  }
+}

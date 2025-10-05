@@ -1,0 +1,46 @@
+{
+  "id": "남원읍_귤빛농장투어_33.2973_126.6898",
+  "name": "귤빛농장투어",
+  "region": "남원읍",
+  "type": "experience",
+  "coordinates": [
+    33.2973,
+    126.6898
+  ],
+  "price_range": "5000-10000",
+  "tags": [
+    "우울할때좋은곳",
+    "힐링스팟",
+    "사진찍기좋은곳"
+  ],
+  "trust_score": 0.8,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.71,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-11-05"
+  },
+  "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+  "verified": true,
+  "last_updated": "2024-11-05",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 652,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 493,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

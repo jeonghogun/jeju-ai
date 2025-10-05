@@ -1,0 +1,55 @@
+{
+  "id": "애월읍_바다바게트_33.4843_126.3035",
+  "name": "바다바게트",
+  "region": "애월읍",
+  "type": "bakery",
+  "coordinates": [
+    33.4843,
+    126.3035
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "럭셔리",
+    "문화체험",
+    "아이동반가능"
+  ],
+  "trust_score": 0.72,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.92,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-13"
+  },
+  "description": "감귤 버터 스콘과 시그니처 케이크가 인기입니다.",
+  "verified": false,
+  "last_updated": "2025-01-13",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 501,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 224,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 497,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

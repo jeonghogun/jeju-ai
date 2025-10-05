@@ -1,0 +1,37 @@
+{
+  "id": "한림읍_바다파이_33.4194_126.2478",
+  "name": "바다파이",
+  "region": "한림읍",
+  "type": "bakery",
+  "coordinates": [
+    33.4194,
+    126.2478
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "노을명소",
+    "친구랑놀기좋은곳",
+    "문화체험"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.72,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-12-15"
+  },
+  "description": "제철 과일을 활용한 디저트로 유명합니다.",
+  "verified": true,
+  "last_updated": "2024-12-15",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 706,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

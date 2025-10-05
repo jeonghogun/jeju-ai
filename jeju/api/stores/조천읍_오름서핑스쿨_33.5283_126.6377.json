@@ -1,0 +1,39 @@
+{
+  "id": "조천읍_오름서핑스쿨_33.5283_126.6377",
+  "name": "오름서핑스쿨",
+  "region": "조천읍",
+  "type": "activity",
+  "coordinates": [
+    33.5283,
+    126.6377
+  ],
+  "price_range": "20000-30000",
+  "tags": [
+    "새벽운영",
+    "감성숙소",
+    "친구랑놀기좋은곳",
+    "사진찍기좋은곳",
+    "현지인맛집"
+  ],
+  "trust_score": 0.88,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.91,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-08-13"
+  },
+  "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-08-13",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 357,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

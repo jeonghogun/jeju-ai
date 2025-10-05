@@ -1,0 +1,48 @@
+{
+  "id": "조천읍_바다리조트_33.5526_126.6301",
+  "name": "바다리조트",
+  "region": "조천읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.5526,
+    126.6301
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "우울할때좋은곳",
+    "현지인맛집",
+    "문화체험",
+    "가성비",
+    "럭셔리"
+  ],
+  "trust_score": 0.74,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.93,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-10"
+  },
+  "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+  "verified": true,
+  "last_updated": "2024-04-10",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 580,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 179,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

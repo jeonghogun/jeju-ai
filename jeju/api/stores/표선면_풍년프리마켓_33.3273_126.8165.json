@@ -1,0 +1,48 @@
+{
+  "id": "표선면_풍년프리마켓_33.3273_126.8165",
+  "name": "풍년프리마켓",
+  "region": "표선면",
+  "type": "market",
+  "coordinates": [
+    33.3273,
+    126.8165
+  ],
+  "price_range": "5000-10000",
+  "tags": [
+    "노을명소",
+    "자연경관",
+    "친구랑놀기좋은곳",
+    "아이동반가능",
+    "문화체험"
+  ],
+  "trust_score": 0.76,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.84,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-06-05"
+  },
+  "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+  "verified": true,
+  "last_updated": "2025-06-05",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 291,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 691,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

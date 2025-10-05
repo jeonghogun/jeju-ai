@@ -1,0 +1,57 @@
+{
+  "id": "제주시_은하스테이_33.501_126.5238",
+  "name": "은하스테이",
+  "region": "제주시",
+  "type": "accommodation",
+  "coordinates": [
+    33.501,
+    126.5238
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "자연경관",
+    "카페투어",
+    "럭셔리",
+    "비올때좋은곳",
+    "아이동반가능"
+  ],
+  "trust_score": 0.7,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.85,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-09-18"
+  },
+  "description": "조식과 야외 바비큐 공간을 제공하는 프라이빗 스테이입니다.",
+  "verified": true,
+  "last_updated": "2025-09-18",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 711,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 752,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 673,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

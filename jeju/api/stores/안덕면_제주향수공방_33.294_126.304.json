@@ -1,0 +1,38 @@
+{
+  "id": "안덕면_제주향수공방_33.294_126.304",
+  "name": "제주향수공방",
+  "region": "안덕면",
+  "type": "experience",
+  "coordinates": [
+    33.294,
+    126.304
+  ],
+  "price_range": "5000-10000",
+  "tags": [
+    "자연경관",
+    "비올때좋은곳",
+    "노을명소",
+    "야경좋은곳"
+  ],
+  "trust_score": 0.89,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.73,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-03-30"
+  },
+  "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+  "verified": true,
+  "last_updated": "2025-03-30",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 545,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

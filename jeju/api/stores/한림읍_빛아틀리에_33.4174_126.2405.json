@@ -1,0 +1,37 @@
+{
+  "id": "한림읍_빛아틀리에_33.4174_126.2405",
+  "name": "빛아틀리에",
+  "region": "한림읍",
+  "type": "gallery",
+  "coordinates": [
+    33.4174,
+    126.2405
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "우울할때좋은곳",
+    "가성비",
+    "현지인맛집"
+  ],
+  "trust_score": 0.92,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.92,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-28"
+  },
+  "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+  "verified": false,
+  "last_updated": "2025-01-28",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 562,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

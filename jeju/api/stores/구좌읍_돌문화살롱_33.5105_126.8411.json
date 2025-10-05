@@ -1,0 +1,46 @@
+{
+  "id": "구좌읍_돌문화살롱_33.5105_126.8411",
+  "name": "돌문화살롱",
+  "region": "구좌읍",
+  "type": "gallery",
+  "coordinates": [
+    33.5105,
+    126.8411
+  ],
+  "price_range": "10000-18000",
+  "tags": [
+    "힐링스팟",
+    "혼자여행좋은곳",
+    "가성비"
+  ],
+  "trust_score": 0.72,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.78,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-06-27"
+  },
+  "description": "레지던시 프로그램을 운영하며 작품 체험도 가능합니다.",
+  "verified": true,
+  "last_updated": "2024-06-27",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 183,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 198,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

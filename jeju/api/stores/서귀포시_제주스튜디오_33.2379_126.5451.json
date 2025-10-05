@@ -1,0 +1,55 @@
+{
+  "id": "서귀포시_제주스튜디오_33.2379_126.5451",
+  "name": "제주스튜디오",
+  "region": "서귀포시",
+  "type": "gallery",
+  "coordinates": [
+    33.2379,
+    126.5451
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "우울할때좋은곳",
+    "혼자여행좋은곳",
+    "가족이랑가기좋은곳"
+  ],
+  "trust_score": 0.88,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.82,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-01-13"
+  },
+  "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+  "verified": false,
+  "last_updated": "2024-01-13",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 710,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 669,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 693,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

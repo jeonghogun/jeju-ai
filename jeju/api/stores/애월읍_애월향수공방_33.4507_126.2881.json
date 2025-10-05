@@ -1,0 +1,55 @@
+{
+  "id": "애월읍_애월향수공방_33.4507_126.2881",
+  "name": "애월향수공방",
+  "region": "애월읍",
+  "type": "experience",
+  "coordinates": [
+    33.4507,
+    126.2881
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "사진찍기좋은곳",
+    "비올때좋은곳",
+    "럭셔리"
+  ],
+  "trust_score": 0.76,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.76,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-11-20"
+  },
+  "description": "로컬 전문가와 함께하는 체험 클래스가 준비되어 있습니다.",
+  "verified": true,
+  "last_updated": "2024-11-20",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 179,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 517,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 628,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

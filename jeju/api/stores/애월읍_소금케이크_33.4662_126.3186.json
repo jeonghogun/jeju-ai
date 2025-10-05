@@ -1,0 +1,57 @@
+{
+  "id": "애월읍_소금케이크_33.4662_126.3186",
+  "name": "소금케이크",
+  "region": "애월읍",
+  "type": "bakery",
+  "coordinates": [
+    33.4662,
+    126.3186
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "감성숙소",
+    "아이동반가능",
+    "카페투어",
+    "문화체험",
+    "자연경관"
+  ],
+  "trust_score": 0.91,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.94,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-12-26"
+  },
+  "description": "제철 과일을 활용한 디저트로 유명합니다.",
+  "verified": true,
+  "last_updated": "2024-12-26",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 467,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 646,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 436,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

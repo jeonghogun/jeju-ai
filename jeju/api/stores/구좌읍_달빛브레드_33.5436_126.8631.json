@@ -1,0 +1,56 @@
+{
+  "id": "구좌읍_달빛브레드_33.5436_126.8631",
+  "name": "달빛브레드",
+  "region": "구좌읍",
+  "type": "bakery",
+  "coordinates": [
+    33.5436,
+    126.8631
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "문화체험",
+    "비올때좋은곳",
+    "카페투어",
+    "가성비"
+  ],
+  "trust_score": 0.75,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.89,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-07-24"
+  },
+  "description": "제철 과일을 활용한 디저트로 유명합니다.",
+  "verified": true,
+  "last_updated": "2025-07-24",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 393,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 516,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 460,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

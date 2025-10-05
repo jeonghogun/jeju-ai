@@ -1,0 +1,39 @@
+{
+  "id": "제주시_한림바자_33.5062_126.5232",
+  "name": "한림바자",
+  "region": "제주시",
+  "type": "market",
+  "coordinates": [
+    33.5062,
+    126.5232
+  ],
+  "price_range": "25000-40000",
+  "tags": [
+    "액티비티",
+    "혼자여행좋은곳",
+    "현지인맛집",
+    "감성숙소",
+    "우울할때좋은곳"
+  ],
+  "trust_score": 0.8,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.76,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-05-03"
+  },
+  "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+  "verified": true,
+  "last_updated": "2024-05-03",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 627,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

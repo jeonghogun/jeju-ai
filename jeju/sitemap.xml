@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://jejudoai-20ee1.web.app/index.json</loc></url>
+  <url><loc>https://jejudoai-20ee1.web.app/stores_list.json</loc></url>
+  <url><loc>https://jejudoai-20ee1.web.app/tags_list.json</loc></url>
+  <url><loc>https://jejudoai-20ee1.web.app/region_list.json</loc></url>
+  <url><loc>https://jejudoai-20ee1.web.app/famous_spots_list.json</loc></url>
+  <url><loc>https://jejudoai-20ee1.web.app/bus_list.json</loc></url>
+  <url><loc>https://jejudoai-20ee1.web.app/api/stores/index.json</loc></url>
+</urlset>
+

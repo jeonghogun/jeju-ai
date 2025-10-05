@@ -1,0 +1,47 @@
+{
+  "id": "안덕면_오일프리마켓_33.2771_126.3161",
+  "name": "오일프리마켓",
+  "region": "안덕면",
+  "type": "market",
+  "coordinates": [
+    33.2771,
+    126.3161
+  ],
+  "price_range": "15000-25000",
+  "tags": [
+    "노을명소",
+    "실내데이트",
+    "자연경관",
+    "야경좋은곳"
+  ],
+  "trust_score": 0.84,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.79,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-01-02"
+  },
+  "description": "핸드메이드 작가들과 플리마켓이 정기적으로 열립니다.",
+  "verified": false,
+  "last_updated": "2025-01-02",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 695,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 533,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

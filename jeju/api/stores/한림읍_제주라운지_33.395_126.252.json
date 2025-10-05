@@ -1,0 +1,56 @@
+{
+  "id": "한림읍_제주라운지_33.395_126.252",
+  "name": "제주라운지",
+  "region": "한림읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.395,
+    126.252
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "친구랑놀기좋은곳",
+    "가족이랑가기좋은곳",
+    "사진찍기좋은곳",
+    "럭셔리"
+  ],
+  "trust_score": 0.92,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.79,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-08-30"
+  },
+  "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+  "verified": false,
+  "last_updated": "2024-08-30",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 743,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 728,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 256,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

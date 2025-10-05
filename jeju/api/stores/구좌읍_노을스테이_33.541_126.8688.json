@@ -1,0 +1,55 @@
+{
+  "id": "구좌읍_노을스테이_33.541_126.8688",
+  "name": "노을스테이",
+  "region": "구좌읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.541,
+    126.8688
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "감성숙소",
+    "새벽운영",
+    "우울할때좋은곳"
+  ],
+  "trust_score": 0.87,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.82,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-02-04"
+  },
+  "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+  "verified": true,
+  "last_updated": "2024-02-04",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 727,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 485,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 580,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

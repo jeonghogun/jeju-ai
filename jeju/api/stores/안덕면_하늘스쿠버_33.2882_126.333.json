@@ -1,0 +1,57 @@
+{
+  "id": "안덕면_하늘스쿠버_33.2882_126.333",
+  "name": "하늘스쿠버",
+  "region": "안덕면",
+  "type": "activity",
+  "coordinates": [
+    33.2882,
+    126.333
+  ],
+  "price_range": "5000-10000",
+  "tags": [
+    "아이동반가능",
+    "비올때좋은곳",
+    "노을명소",
+    "문화체험",
+    "힐링스팟"
+  ],
+  "trust_score": 0.85,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.76,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-05-08"
+  },
+  "description": "바다와 산을 동시에 느낄 수 있는 액티비티 프로그램을 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-05-08",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 703,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 188,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 605,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

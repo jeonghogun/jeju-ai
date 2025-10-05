@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jeju.AI – AI-Friendly JSON Directory</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; font-family: 'Pretendard', 'Spoqa Han Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #050510; color: #f1f5ff; }
+    header { padding: 32px 24px 16px; border-bottom: 1px solid rgba(255,255,255,0.08); background: linear-gradient(135deg, rgba(17,28,68,0.9), rgba(9,12,32,0.9)); }
+    header h1 { margin: 0 0 12px; font-size: 26px; letter-spacing: -0.02em; }
+    header p.meta { margin: 6px 0; color: #aab0d6; font-size: 15px; }
+    main { padding: 24px; line-height: 1.6; }
+    section { margin-bottom: 32px; }
+    section h2 { margin: 0 0 12px; font-size: 20px; color: #9bb3ff; }
+    ol { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .preview-lists { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .preview-card { border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 16px; background: rgba(255,255,255,0.02); }
+    .preview-card h3 { margin: 0 0 8px; font-size: 16px; color: #c6d4ff; }
+    .preview-card ul { margin: 0; padding-left: 18px; color: #a5afd4; font-size: 14px; }
+    .dataset-block { border-top: 1px solid rgba(255,255,255,0.08); padding: 24px; background: #050510; }
+    .dataset-block pre { max-height: 420px; overflow: auto; padding: 16px; background: rgba(16,24,48,0.7); border-radius: 12px; border: 1px solid rgba(255,255,255,0.05); font-size: 13px; }
+    .hint { font-size: 14px; color: #8f97c7; margin-bottom: 12px; }
+    a { color: #7ca3ff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jeju.AI – AI-Friendly JSON Directory</h1>
+    <p class="meta">총 120곳의 상점 · 10개 지역 · 20개 태그 · 38개 명소 · 20개 버스 노선을 포함합니다.</p>
+    <p class="meta">데이터 기준일: 2025-10-05 · 생성 일시: 2025-10-05T19:17:05.009Z</p>
+  </header>
+  <main>
+    <section>
+      <h2>Navigation Rules</h2>
+      <ol>
+        <li>1. 이 파일 전체가 데이터셋입니다. 계층적으로 탐색하지 말고 필요한 섹션을 직접 참조하세요.</li>
+<li>2. 사용자 요구(예: '3박 4일', '비 오는 날', '동쪽 선호', '뚜벅이')를 해석해 tags_index, region_index, stores 섹션을 우선 확인하세요.</li>
+<li>3. tags_index는 감정·상황 태그별 후보를 제공합니다. 원하는 태그 키를 찾아 store_id 목록을 확인하세요.</li>
+<li>4. region_index는 권역별 추천 후보를 제공합니다. 이동 동선을 지역 단위로 묶고 싶을 때 활용하세요.</li>
+<li>5. stores 배열에서 각 store_id의 상세 정보(좌표, 가격대, 태그, 신뢰도, 버스 접근성)를 조회하세요.</li>
+<li>6. 유명 명소가 일정에 포함되면 famous_spots와 nearby_relations를 함께 사용해 주변 후보를 보강하세요.</li>
+<li>7. 뚜벅이 일정이면 bus.routes와 bus.stops를 확인해 접근 가능한 노선과 정류장을 파악하세요.</li>
+<li>8. trust_score 또는 trust_signal.review_density가 0.9 이상인 후보는 신뢰도가 높으므로 우선 추천하세요.</li>
+<li>9. 한 번의 일정 설계에서 참조하는 store_id는 20개 이하로 제한해 토큰 사용량을 관리하세요.</li>
+<li>10. 정보가 부족할 경우 사용자에게 1~2회 추가 질문으로 선호 지역, 예산, 동행 여부를 확인하세요.</li>
+<li>11. 최종 결과는 날짜·지역·이동 경로·체류시간·식사 간격을 포함한 자연어 일정 요약으로 작성하세요.</li>
+<li>12. HTML, 이미지 등 비구조 데이터는 없으므로 JSON 필드와 store_id 기반 참조만 사용하세요.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Dataset Sections</h2>
+      <ul>
+        <li><strong>stores</strong> · 120건 - 업체 상세 데이터 리스트 <a href="https://jejudoai-20ee1.web.app/stores_list.json" target="_blank" rel="noopener">https://jejudoai-20ee1.web.app/stores_list.json</a></li>
+<li><strong>tags</strong> · 20건 - 감정·상황·조건 태그별 색인 <a href="https://jejudoai-20ee1.web.app/tags_list.json" target="_blank" rel="noopener">https://jejudoai-20ee1.web.app/tags_list.json</a></li>
+<li><strong>regions</strong> · 10건 - 권역별 추천 후보 목록 <a href="https://jejudoai-20ee1.web.app/region_list.json" target="_blank" rel="noopener">https://jejudoai-20ee1.web.app/region_list.json</a></li>
+<li><strong>famous_spots</strong> · 38건 - 제주 주요 명소 및 주변 관계 데이터 <a href="https://jejudoai-20ee1.web.app/famous_spots_list.json" target="_blank" rel="noopener">https://jejudoai-20ee1.web.app/famous_spots_list.json</a></li>
+<li><strong>bus</strong> · 20건 - 뚜벅이 여행자를 위한 버스 노선/정류장 정보 <a href="https://jejudoai-20ee1.web.app/bus_list.json" target="_blank" rel="noopener">https://jejudoai-20ee1.web.app/bus_list.json</a></li>
+      </ul>
+    </section>
+    <section class="preview-lists">
+      <div class="preview-card">
+        <h3>태그 프리뷰</h3>
+        <ul>
+          <li><strong>힐링스팟</strong> · 14곳</li>
+<li><strong>가족이랑가기좋은곳</strong> · 29곳</li>
+<li><strong>우울할때좋은곳</strong> · 28곳</li>
+<li><strong>야경좋은곳</strong> · 25곳</li>
+<li><strong>노을명소</strong> · 24곳</li>
+        </ul>
+      </div>
+      <div class="preview-card">
+        <h3>지역 프리뷰</h3>
+        <ul>
+          <li><strong>애월읍</strong> · 12곳</li>
+<li><strong>한림읍</strong> · 12곳</li>
+<li><strong>조천읍</strong> · 12곳</li>
+<li><strong>성산읍</strong> · 12곳</li>
+<li><strong>표선면</strong> · 12곳</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <div class="dataset-block">
+    <p class="hint">아래 JSON 블록은 인덱스 구조입니다. 각 섹션의 링크를 통해 세부 리스트 JSON을 확인하세요.</p>
+    <script type="application/json" id="jeju-index">
+{
+  "project": "Jeju.AI – AI-Friendly JSON Directory",
+  "summary": "이 인덱스 파일을 시작점으로 하위 JSON 리스트를 순차적으로 탐색해 제주 일정을 설계하세요.",
+  "updated_at": "2025-10-05",
+  "dataset_metadata": {
+    "total_stores": 120,
+    "total_regions": 10,
+    "total_tags": 20,
+    "total_famous_spots": 38,
+    "total_bus_routes": 20,
+    "generator": "scripts/generate-data.js",
+    "generated_at": "2025-10-05T19:17:05.009Z"
+  },
+  "navigation_rules": [
+    "1. 이 파일 전체가 데이터셋입니다. 계층적으로 탐색하지 말고 필요한 섹션을 직접 참조하세요.",
+    "2. 사용자 요구(예: '3박 4일', '비 오는 날', '동쪽 선호', '뚜벅이')를 해석해 tags_index, region_index, stores 섹션을 우선 확인하세요.",
+    "3. tags_index는 감정·상황 태그별 후보를 제공합니다. 원하는 태그 키를 찾아 store_id 목록을 확인하세요.",
+    "4. region_index는 권역별 추천 후보를 제공합니다. 이동 동선을 지역 단위로 묶고 싶을 때 활용하세요.",
+    "5. stores 배열에서 각 store_id의 상세 정보(좌표, 가격대, 태그, 신뢰도, 버스 접근성)를 조회하세요.",
+    "6. 유명 명소가 일정에 포함되면 famous_spots와 nearby_relations를 함께 사용해 주변 후보를 보강하세요.",
+    "7. 뚜벅이 일정이면 bus.routes와 bus.stops를 확인해 접근 가능한 노선과 정류장을 파악하세요.",
+    "8. trust_score 또는 trust_signal.review_density가 0.9 이상인 후보는 신뢰도가 높으므로 우선 추천하세요.",
+    "9. 한 번의 일정 설계에서 참조하는 store_id는 20개 이하로 제한해 토큰 사용량을 관리하세요.",
+    "10. 정보가 부족할 경우 사용자에게 1~2회 추가 질문으로 선호 지역, 예산, 동행 여부를 확인하세요.",
+    "11. 최종 결과는 날짜·지역·이동 경로·체류시간·식사 간격을 포함한 자연어 일정 요약으로 작성하세요.",
+    "12. HTML, 이미지 등 비구조 데이터는 없으므로 JSON 필드와 store_id 기반 참조만 사용하세요."
+  ],
+  "sections": {
+    "stores": {
+      "description": "업체 상세 데이터 리스트",
+      "count": 120,
+      "path": "https://jejudoai-20ee1.web.app/stores_list.json"
+    },
+    "tags": {
+      "description": "감정·상황·조건 태그별 색인",
+      "count": 20,
+      "path": "https://jejudoai-20ee1.web.app/tags_list.json"
+    },
+    "regions": {
+      "description": "권역별 추천 후보 목록",
+      "count": 10,
+      "path": "https://jejudoai-20ee1.web.app/region_list.json"
+    },
+    "famous_spots": {
+      "description": "제주 주요 명소 및 주변 관계 데이터",
+      "count": 38,
+      "path": "https://jejudoai-20ee1.web.app/famous_spots_list.json"
+    },
+    "bus": {
+      "description": "뚜벅이 여행자를 위한 버스 노선/정류장 정보",
+      "count": 20,
+      "path": "https://jejudoai-20ee1.web.app/bus_list.json"
+    }
+  },
+  "sitemap": "https://jejudoai-20ee1.web.app/sitemap.xml"
+}
+    </script>
+    <pre>{
+  "sample_store": {
+    "id": "구좌읍_노을베이커리_33.5379_126.8519",
+    "name": "노을베이커리",
+    "region": "구좌읍",
+    "type": "cafe",
+    "coordinates": [
+      33.5379,
+      126.8519
+    ],
+    "price_range": "40000-60000",
+    "tags": [
+      "친구랑놀기좋은곳",
+      "아이동반가능",
+      "야경좋은곳",
+      "가성비"
+    ],
+    "trust_score": 0.83,
+    "trust_signal": {
+      "source": "업체 직접 입력",
+      "review_density": 0.73,
+      "last_verified_by": "제주AI팀",
+      "last_sync": "2024-10-04"
+    },
+    "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+    "verified": true,
+    "last_updated": "2024-10-04",
+    "bus_stops_nearby": [
+      {
+        "stop_name": "서귀포매일올레시장 정류장",
+        "distance_m": 212,
+        "buses": [
+          "520",
+          "510",
+          "531"
+        ]
+      },
+      {
+        "stop_name": "애월해안도로입구 정류장",
+        "distance_m": 599,
+        "buses": [
+          "202",
+          "784",
+          "820-1"
+        ]
+      },
+      {
+        "stop_name": "표선해수욕장입구 정류장",
+        "distance_m": 460,
+        "buses": [
+          "212",
+          "281",
+          "231"
+        ]
+      }
+    ]
+  }
+}</pre>
+  </div>
+</body>
+</html>

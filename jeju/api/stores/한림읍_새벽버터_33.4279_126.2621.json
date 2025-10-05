@@ -1,0 +1,38 @@
+{
+  "id": "한림읍_새벽버터_33.4279_126.2621",
+  "name": "새벽버터",
+  "region": "한림읍",
+  "type": "cafe",
+  "coordinates": [
+    33.4279,
+    126.2621
+  ],
+  "price_range": "25000-40000",
+  "tags": [
+    "비올때좋은곳",
+    "가족이랑가기좋은곳",
+    "새벽운영",
+    "카페투어"
+  ],
+  "trust_score": 0.75,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.91,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-08-26"
+  },
+  "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+  "verified": false,
+  "last_updated": "2024-08-26",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 471,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

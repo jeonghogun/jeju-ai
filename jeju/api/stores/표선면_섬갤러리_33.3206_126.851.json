@@ -1,0 +1,48 @@
+{
+  "id": "표선면_섬갤러리_33.3206_126.851",
+  "name": "섬갤러리",
+  "region": "표선면",
+  "type": "gallery",
+  "coordinates": [
+    33.3206,
+    126.851
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "야경좋은곳",
+    "가성비",
+    "친구랑놀기좋은곳",
+    "감성숙소",
+    "문화체험"
+  ],
+  "trust_score": 0.91,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.89,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-03-18"
+  },
+  "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+  "verified": true,
+  "last_updated": "2024-03-18",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 642,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 671,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

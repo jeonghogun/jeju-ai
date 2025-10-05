@@ -1,0 +1,47 @@
+{
+  "id": "제주시_돌하르방밥상_33.5042_126.5444",
+  "name": "돌하르방밥상",
+  "region": "제주시",
+  "type": "restaurant",
+  "coordinates": [
+    33.5042,
+    126.5444
+  ],
+  "price_range": "12000-20000",
+  "tags": [
+    "액티비티",
+    "실내데이트",
+    "가족이랑가기좋은곳",
+    "가성비"
+  ],
+  "trust_score": 0.74,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.85,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-03-09"
+  },
+  "description": "현지인들이 즐겨 찾는 담백한 집밥 스타일의 식당입니다.",
+  "verified": true,
+  "last_updated": "2024-03-09",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 773,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 416,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

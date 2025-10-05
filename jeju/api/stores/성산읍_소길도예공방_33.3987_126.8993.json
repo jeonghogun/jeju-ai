@@ -1,0 +1,48 @@
+{
+  "id": "성산읍_소길도예공방_33.3987_126.8993",
+  "name": "소길도예공방",
+  "region": "성산읍",
+  "type": "experience",
+  "coordinates": [
+    33.3987,
+    126.8993
+  ],
+  "price_range": "10000-18000",
+  "tags": [
+    "새벽운영",
+    "자연경관",
+    "비올때좋은곳",
+    "가족이랑가기좋은곳",
+    "카페투어"
+  ],
+  "trust_score": 0.89,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.81,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-02-23"
+  },
+  "description": "제주만의 문화를 깊이 체험할 수 있는 프로그램입니다.",
+  "verified": false,
+  "last_updated": "2024-02-23",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 770,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 375,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    }
+  ]
+}

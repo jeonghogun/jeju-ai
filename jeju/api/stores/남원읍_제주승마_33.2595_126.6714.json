@@ -1,0 +1,55 @@
+{
+  "id": "남원읍_제주승마_33.2595_126.6714",
+  "name": "제주승마",
+  "region": "남원읍",
+  "type": "activity",
+  "coordinates": [
+    33.2595,
+    126.6714
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "비올때좋은곳",
+    "가성비",
+    "문화체험"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.78,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-02-20"
+  },
+  "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-02-20",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 323,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 154,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 272,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

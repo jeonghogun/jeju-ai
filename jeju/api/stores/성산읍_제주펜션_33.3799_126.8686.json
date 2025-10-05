@@ -1,0 +1,37 @@
+{
+  "id": "성산읍_제주펜션_33.3799_126.8686",
+  "name": "제주펜션",
+  "region": "성산읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.3799,
+    126.8686
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "우울할때좋은곳",
+    "가족이랑가기좋은곳",
+    "문화체험"
+  ],
+  "trust_score": 0.78,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.91,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-03-28"
+  },
+  "description": "자연 속에서 힐링할 수 있는 독채 형태의 숙소입니다.",
+  "verified": true,
+  "last_updated": "2024-03-28",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 214,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

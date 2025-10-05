@@ -1,0 +1,46 @@
+{
+  "id": "남원읍_돌담풀빌라_33.2595_126.6946",
+  "name": "돌담풀빌라",
+  "region": "남원읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.2595,
+    126.6946
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "자연경관",
+    "비올때좋은곳",
+    "야경좋은곳"
+  ],
+  "trust_score": 0.8,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.84,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-03-11"
+  },
+  "description": "모든 객실에서 노을이 보이는 감성 숙소입니다.",
+  "verified": true,
+  "last_updated": "2024-03-11",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 525,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 282,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

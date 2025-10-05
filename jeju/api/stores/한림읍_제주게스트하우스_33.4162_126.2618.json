@@ -1,0 +1,39 @@
+{
+  "id": "한림읍_제주게스트하우스_33.4162_126.2618",
+  "name": "제주게스트하우스",
+  "region": "한림읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.4162,
+    126.2618
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "카페투어",
+    "새벽운영",
+    "야경좋은곳",
+    "감성숙소",
+    "우울할때좋은곳"
+  ],
+  "trust_score": 0.73,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.81,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-03-27"
+  },
+  "description": "모든 객실에서 노을이 보이는 감성 숙소입니다.",
+  "verified": false,
+  "last_updated": "2025-03-27",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 723,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

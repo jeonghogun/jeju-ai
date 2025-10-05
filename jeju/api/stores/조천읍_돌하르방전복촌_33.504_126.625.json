@@ -1,0 +1,48 @@
+{
+  "id": "조천읍_돌하르방전복촌_33.504_126.625",
+  "name": "돌하르방전복촌",
+  "region": "조천읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.504,
+    126.625
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "비올때좋은곳",
+    "현지인맛집",
+    "사진찍기좋은곳",
+    "노을명소",
+    "액티비티"
+  ],
+  "trust_score": 0.72,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.85,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-08-11"
+  },
+  "description": "제철 해산물과 신선한 식재료로 구성된 메뉴를 제공합니다.",
+  "verified": true,
+  "last_updated": "2025-08-11",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 195,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 204,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    }
+  ]
+}

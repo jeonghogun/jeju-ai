@@ -1,0 +1,56 @@
+{
+  "id": "조천읍_제주요가_33.4999_126.6399",
+  "name": "제주요가",
+  "region": "조천읍",
+  "type": "activity",
+  "coordinates": [
+    33.4999,
+    126.6399
+  ],
+  "price_range": "25000-40000",
+  "tags": [
+    "새벽운영",
+    "자연경관",
+    "현지인맛집",
+    "실내데이트"
+  ],
+  "trust_score": 0.82,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.88,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-12-18"
+  },
+  "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+  "verified": true,
+  "last_updated": "2024-12-18",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 378,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 246,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 435,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    }
+  ]
+}

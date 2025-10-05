@@ -1,0 +1,56 @@
+{
+  "id": "서귀포시_에코요가_33.26_126.5581",
+  "name": "에코요가",
+  "region": "서귀포시",
+  "type": "activity",
+  "coordinates": [
+    33.26,
+    126.5581
+  ],
+  "price_range": "5000-10000",
+  "tags": [
+    "문화체험",
+    "혼자여행좋은곳",
+    "새벽운영",
+    "감성숙소"
+  ],
+  "trust_score": 0.93,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.85,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-06-08"
+  },
+  "description": "전문 인스트럭터와 함께 안전하게 체험할 수 있습니다.",
+  "verified": false,
+  "last_updated": "2024-06-08",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 525,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "표선해수욕장입구 정류장",
+      "distance_m": 154,
+      "buses": [
+        "212",
+        "281",
+        "231"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 338,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

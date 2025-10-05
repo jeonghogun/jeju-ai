@@ -1,0 +1,55 @@
+{
+  "id": "남원읍_감귤갤러리_33.2755_126.6731",
+  "name": "감귤갤러리",
+  "region": "남원읍",
+  "type": "gallery",
+  "coordinates": [
+    33.2755,
+    126.6731
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "우울할때좋은곳",
+    "문화체험",
+    "카페투어"
+  ],
+  "trust_score": 0.84,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.72,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-10-16"
+  },
+  "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+  "verified": true,
+  "last_updated": "2024-10-16",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 181,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 568,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 591,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "애월읍_제주정식_33.4558_126.3321",
+  "name": "제주정식",
+  "region": "애월읍",
+  "type": "restaurant",
+  "coordinates": [
+    33.4558,
+    126.3321
+  ],
+  "price_range": "20000-30000",
+  "tags": [
+    "사진찍기좋은곳",
+    "비올때좋은곳",
+    "실내데이트"
+  ],
+  "trust_score": 0.71,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.82,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-07-04"
+  },
+  "description": "바다 전망 좌석에서 여유롭게 식사를 즐길 수 있습니다.",
+  "verified": true,
+  "last_updated": "2024-07-04",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "성산일출봉입구 정류장",
+      "distance_m": 683,
+      "buses": [
+        "201",
+        "212",
+        "910"
+      ]
+    },
+    {
+      "stop_name": "애월해안도로입구 정류장",
+      "distance_m": 333,
+      "buses": [
+        "202",
+        "784",
+        "820-1"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 612,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

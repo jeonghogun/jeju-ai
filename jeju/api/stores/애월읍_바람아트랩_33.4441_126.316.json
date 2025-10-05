@@ -1,0 +1,38 @@
+{
+  "id": "애월읍_바람아트랩_33.4441_126.316",
+  "name": "바람아트랩",
+  "region": "애월읍",
+  "type": "gallery",
+  "coordinates": [
+    33.4441,
+    126.316
+  ],
+  "price_range": "40000-60000",
+  "tags": [
+    "야경좋은곳",
+    "혼자여행좋은곳",
+    "실내데이트",
+    "사진찍기좋은곳"
+  ],
+  "trust_score": 0.72,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.83,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-05-09"
+  },
+  "description": "지역 작가들의 작품을 전시하는 복합문화공간입니다.",
+  "verified": true,
+  "last_updated": "2025-05-09",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "하귀초등학교앞 정류장",
+      "distance_m": 591,
+      "buses": [
+        "455",
+        "782",
+        "202"
+      ]
+    }
+  ]
+}

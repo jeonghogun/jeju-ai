@@ -1,0 +1,37 @@
+{
+  "id": "서귀포시_동문스퀘어_33.2673_126.5584",
+  "name": "동문스퀘어",
+  "region": "서귀포시",
+  "type": "market",
+  "coordinates": [
+    33.2673,
+    126.5584
+  ],
+  "price_range": "30000-50000",
+  "tags": [
+    "감성숙소",
+    "현지인맛집",
+    "힐링스팟"
+  ],
+  "trust_score": 0.7,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.77,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-09-24"
+  },
+  "description": "제주 농수산물을 직거래로 구매할 수 있는 공간입니다.",
+  "verified": true,
+  "last_updated": "2024-09-24",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 362,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "표선면_새벽과자점_33.3503_126.8386",
+  "name": "새벽과자점",
+  "region": "표선면",
+  "type": "bakery",
+  "coordinates": [
+    33.3503,
+    126.8386
+  ],
+  "price_range": "8000-15000",
+  "tags": [
+    "비올때좋은곳",
+    "우울할때좋은곳",
+    "액티비티",
+    "혼자여행좋은곳",
+    "현지인맛집"
+  ],
+  "trust_score": 0.94,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.77,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-10-01"
+  },
+  "description": "제철 과일을 활용한 디저트로 유명합니다.",
+  "verified": true,
+  "last_updated": "2024-10-01",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 259,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

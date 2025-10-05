@@ -1,0 +1,47 @@
+{
+  "id": "조천읍_하늘카약_33.5252_126.6218",
+  "name": "하늘카약",
+  "region": "조천읍",
+  "type": "activity",
+  "coordinates": [
+    33.5252,
+    126.6218
+  ],
+  "price_range": "10000-18000",
+  "tags": [
+    "감성숙소",
+    "노을명소",
+    "사진찍기좋은곳",
+    "실내데이트"
+  ],
+  "trust_score": 0.81,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.71,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-08-19"
+  },
+  "description": "초보자도 쉽게 참여할 수 있도록 장비와 교육을 제공합니다.",
+  "verified": true,
+  "last_updated": "2025-08-19",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 185,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 503,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

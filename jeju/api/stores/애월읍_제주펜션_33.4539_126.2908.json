@@ -1,0 +1,47 @@
+{
+  "id": "애월읍_제주펜션_33.4539_126.2908",
+  "name": "제주펜션",
+  "region": "애월읍",
+  "type": "accommodation",
+  "coordinates": [
+    33.4539,
+    126.2908
+  ],
+  "price_range": "7000-12000",
+  "tags": [
+    "액티비티",
+    "아이동반가능",
+    "문화체험",
+    "친구랑놀기좋은곳"
+  ],
+  "trust_score": 0.83,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.88,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2025-06-03"
+  },
+  "description": "모든 객실에서 노을이 보이는 감성 숙소입니다.",
+  "verified": true,
+  "last_updated": "2025-06-03",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "한담해변입구 정류장",
+      "distance_m": 341,
+      "buses": [
+        "771",
+        "774",
+        "772"
+      ]
+    },
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 543,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    }
+  ]
+}

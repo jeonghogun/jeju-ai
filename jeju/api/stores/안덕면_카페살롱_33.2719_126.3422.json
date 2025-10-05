@@ -1,0 +1,48 @@
+{
+  "id": "안덕면_카페살롱_33.2719_126.3422",
+  "name": "카페살롱",
+  "region": "안덕면",
+  "type": "cafe",
+  "coordinates": [
+    33.2719,
+    126.3422
+  ],
+  "price_range": "10000-18000",
+  "tags": [
+    "럭셔리",
+    "실내데이트",
+    "가성비",
+    "문화체험",
+    "야경좋은곳"
+  ],
+  "trust_score": 0.94,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.77,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-12-22"
+  },
+  "description": "한적한 분위기에서 감성 가득한 사진을 남기기 좋습니다.",
+  "verified": true,
+  "last_updated": "2024-12-22",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 533,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    },
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 193,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "애월읍_돌아트랩_33.4573_126.3242",
+  "name": "돌아트랩",
+  "region": "애월읍",
+  "type": "gallery",
+  "coordinates": [
+    33.4573,
+    126.3242
+  ],
+  "price_range": "60000-90000",
+  "tags": [
+    "힐링스팟",
+    "가족이랑가기좋은곳",
+    "우울할때좋은곳"
+  ],
+  "trust_score": 0.79,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.9,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-10-06"
+  },
+  "description": "전시와 카페가 결합된 공간으로 여유 있게 머물기 좋습니다.",
+  "verified": true,
+  "last_updated": "2024-10-06",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "중문관광단지입구 정류장",
+      "distance_m": 284,
+      "buses": [
+        "520",
+        "521",
+        "940"
+      ]
+    },
+    {
+      "stop_name": "함덕해수욕장 정류장",
+      "distance_m": 685,
+      "buses": [
+        "101",
+        "102",
+        "201"
+      ]
+    }
+  ]
+}

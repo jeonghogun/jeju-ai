@@ -1,0 +1,37 @@
+{
+  "id": "표선면_한림프리마켓_33.3231_126.8468",
+  "name": "한림프리마켓",
+  "region": "표선면",
+  "type": "market",
+  "coordinates": [
+    33.3231,
+    126.8468
+  ],
+  "price_range": "25000-40000",
+  "tags": [
+    "실내데이트",
+    "힐링스팟",
+    "문화체험"
+  ],
+  "trust_score": 0.75,
+  "trust_signal": {
+    "source": "업체 직접 입력",
+    "review_density": 0.78,
+    "last_verified_by": "제주AI팀",
+    "last_sync": "2024-04-04"
+  },
+  "description": "주말마다 라이브 공연과 푸드트럭이 함께합니다.",
+  "verified": false,
+  "last_updated": "2024-04-04",
+  "bus_stops_nearby": [
+    {
+      "stop_name": "서귀포매일올레시장 정류장",
+      "distance_m": 727,
+      "buses": [
+        "520",
+        "510",
+        "531"
+      ]
+    }
+  ]
+}
